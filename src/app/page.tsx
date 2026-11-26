@@ -2,6 +2,7 @@
 "use client";
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+import TaohuayuanLogo from '@/components/TaohuayuanLogo';
 
 // ==========================================
 // 🌿 养生疗愈画卷数据字典 (HEAL-ZONE)
@@ -212,17 +213,17 @@ export default function TaohuayuanLanding() {
                 .lang-en .en { display: inline-block !important; }
                 .lang-en .en-block { display: block !important; }
                 nav {
-                    position: fixed; top: 0; width: 100%; padding: 20px 50px; display: flex; justify-content: space-between; align-items: center; background: rgba(5, 5, 8, 0.8); backdrop-filter: blur(10px); z-index: 1000; border-bottom: 1px solid var(--glass-border);
+                    position: fixed; top: 0; width: 100%; padding: 8px 32px; display: flex; justify-content: space-between; align-items: center; gap: 18px; background: rgba(5, 5, 8, 0.8); backdrop-filter: blur(10px); z-index: 1000; border-bottom: 1px solid var(--glass-border);
                 }
-                .logo { font-size: 1.5rem; font-weight: 700; letter-spacing: 2px; }
-                .logo span { color: var(--neon-peach); text-shadow: 0 0 10px rgba(255,107,129,0.5); }
-                .nav-links { display: flex; gap: 20px; align-items: center; }
+                .logo { display: flex; align-items: center; flex: 0 0 auto; line-height: 0; text-decoration: none; }
+                .logo svg { height: 118px; width: auto; display: block; }
+                .nav-links { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
                 .nav-links a, .nav-links button { color: var(--text-main); text-decoration: none; font-size: 0.9rem; transition: color 0.3s; background: none; border: none; cursor: pointer;}
                 .nav-links a:hover, .nav-links button:hover { color: var(--neon-cyan); }
                 .lang-switch { border: 1px solid var(--neon-cyan) !important; color: var(--neon-cyan) !important; padding: 6px 14px !important; border-radius: 20px; font-weight: 600; }
                 .lang-switch:hover { background: var(--neon-cyan) !important; color: #000 !important; box-shadow: 0 0 15px var(--neon-cyan); }
                 
-                .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; position: relative; padding: 120px 20px 80px; }
+                .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; position: relative; padding: 168px 20px 80px; }
                 .hero::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 60vw; height: 60vw; background: radial-gradient(circle, rgba(255,107,129,0.15) 0%, rgba(0,243,255,0.05) 50%, transparent 70%); z-index: -1; animation: pulse 6s infinite alternate; }
                 @keyframes pulse { 0% { transform: translate(-50%, -50%) scale(1); } 100% { transform: translate(-50%, -50%) scale(1.1); } }
                 
@@ -370,6 +371,9 @@ export default function TaohuayuanLanding() {
                 .footer-label { display: block; font-size: 0.9rem; margin-bottom: 5px; color: #a0aec0; }
 
                 @media (max-width: 768px) {
+                    nav { padding: 8px 14px; align-items: flex-start; }
+                    .logo svg { height: 88px; }
+                    .hero { padding-top: 200px; }
                     h1 { font-size: 2.5rem; }
                     .matrix-code { font-size: 1.5rem; }
                     .forge-controls { grid-template-columns: 1fr; }
@@ -385,9 +389,18 @@ export default function TaohuayuanLanding() {
 
             {/* 导航栏 */}
             <nav>
-                <div className="logo">
-                    <span className="cn">桃花源</span><span className="en">TAOHUAYUAN</span><span>.WORLD</span>
-                </div>
+                <Link
+                    href="/"
+                    className="logo"
+                    aria-label="TAOHUAYUAN 桃花源世界模型"
+                    onClick={() => {
+                        if (window.location.pathname === "/") {
+                            window.scrollTo({ top: 0, behavior: "smooth" });
+                        }
+                    }}
+                >
+                    <TaohuayuanLogo />
+                </Link>
                 <div className="nav-links">
                     <a href="#physical-dataset" className="cn">人间仙景</a>
                     <a href="#physical-dataset" className="en">Visions</a>
@@ -395,6 +408,10 @@ export default function TaohuayuanLanding() {
                     {/* ✨ 新增：养生疗愈 导航链接 */}
                     <a href="#healing-dataset" className="cn">养生疗愈</a>
                     <a href="#healing-dataset" className="en">Healing</a>
+                    <Link href="/taoyuan" className="cn">桃源原乡</Link>
+                    <Link href="/taoyuan" className="en">Taoyuan</Link>
+                    <Link href="/S2RB" className="cn">彩虹桥</Link>
+                    <Link href="/S2RB" className="en">S2RB</Link>
                    <Link href="/CPAA" className="cn">AI物理对齐</Link>
                     <Link href="/CPAA" className="en">Changde AI Physical Alignment Architectur</Link>
                    <Link href="/Three-Laws" className="cn">硅基智能三定律</Link>
