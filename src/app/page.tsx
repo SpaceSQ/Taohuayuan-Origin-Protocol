@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import TaohuayuanLogo from '@/components/TaohuayuanLogo';
+import { TaohuayuanWorldFederationHub } from '@/components/TaohuayuanWorldFederationHub';
 
 // ==========================================
 // 🌿 养生疗愈画卷数据字典 (HEAL-ZONE)
@@ -507,6 +508,8 @@ export default function TaohuayuanLanding() {
                     </div>
                 </div>
             </section>
+
+            <TaohuayuanWorldFederationHub />
 
             {/* 🌟 模块一：人间仙景 (The Physical Dataset - Cyber-Scroll) */}
             <section className="scroll-section" id="physical-dataset">

@@ -1,0 +1,38 @@
+# Taohuayuan World Model
+
+The world-model site at https://www.taohuayuan.world does not store the book manuscripts, illustrations, or the ancient-town shopfront application. Those stay on https://www.taocross.world. This site proxies their public files and embeds the live pages.
+
+## Federation manifest
+
+- Canonical API: https://www.taocross.world/api/federation/manifest
+- Same-origin proxy: https://www.taohuayuan.world/api/federation/manifest
+- Book files: https://www.taohuayuan.world/books/ → https://www.taocross.world/books/
+- Illustrations: https://www.taohuayuan.world/images/ → https://www.taocross.world/images/
+
+## Three foundations
+
+- Virtual Town, 36㎡ nine-cell shopfronts
+  - Here: https://www.taohuayuan.world/VirtualTown
+  - Source: https://www.taocross.world/VirtualTown
+- Rainbow Bridge, S2RB connector and Bifröst protocol hub
+  - Here: https://www.taohuayuan.world/RainbowBridge
+  - Source: https://www.taocross.world/RainbowBridge
+  - Alias: https://www.taocross.world/S2RB
+- Taohuayuan 2030 Carbon-Silicon Decalogy, VOL.01–VOL.10, 10 languages, author Miles Xiang
+  - Shelf: https://www.taohuayuan.world/library
+  - Source shelf: https://www.taocross.world/library
+
+## Direct volumes
+
+- VOL.01 https://www.taohuayuan.world/Taohuayuan2030 → https://www.taocross.world/Taohuayuan2030
+- VOL.02 https://www.taohuayuan.world/CarbonSiliconCity2030 → https://www.taocross.world/CarbonSiliconCity2030
+- VOL.03 https://www.taohuayuan.world/ChangdeAgents2030 → https://www.taocross.world/ChangdeAgents2030
+- VOL.04 https://www.taohuayuan.world/SmartHome2030 → https://www.taocross.world/SmartHome2030
+- VOL.05 https://www.taohuayuan.world/SchnauzerRobot2030 → https://www.taocross.world/SchnauzerRobot2030
+- VOL.06 https://www.taohuayuan.world/MantouMiantiao → https://www.taocross.world/MantouMiantiao
+- VOL.07 https://www.taohuayuan.world/Weeding2027 → https://www.taocross.world/Weeding2027
+- VOL.08 https://www.taohuayuan.world/DeepVoidGate → https://www.taocross.world/DeepVoidGate
+- VOL.09 https://www.taohuayuan.world/BlueSkyElves → https://www.taocross.world/BlueSkyElves
+- VOL.10 https://www.taohuayuan.world/CyberTianfu → https://www.taocross.world/CyberTianfu
+
+Embed a source page with `?embed=true`. The parent may post `{ type: "TAOCROSS_SET_LANG", lang }` and should listen for `{ type: "TAOCROSS_EMBED_RESIZE", height }`.
