@@ -4,6 +4,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import TaohuayuanLogo from '@/components/TaohuayuanLogo';
 import { TaohuayuanWorldFederationHub } from '@/components/TaohuayuanWorldFederationHub';
+import CentralHubNov2026 from '@/components/CentralHubNov2026';
 
 // ==========================================
 // 🌿 养生疗愈画卷数据字典 (HEAL-ZONE)
@@ -837,59 +838,7 @@ export default function TaohuayuanLanding() {
                     <span className="en">Central Hub <span>(News & Protocols)</span></span>
                 </h2>
                 
-                <div className="grid-4">
-                    {/* 1. 新闻频道 */}
-                    <div className="card" style={{ padding: '20px', background: 'rgba(255,255,255,0.02)' }}>
-                        <h3 style={{ color: 'var(--neon-cyan)', borderBottom: '1px solid #333', paddingBottom: '10px', fontSize: '1.2rem', margin: 0 }}>📺 桃花源新闻</h3>
-                        <ul style={{ listStyle: 'none', marginTop: '15px' }}>
-                            {newsData.news?.length > 0 ? newsData.news.map((item: any) => (
-                                <li key={item.slug} style={{ marginBottom: '12px', fontSize: '0.9rem', lineHeight: '1.4' }}>
-                                    <span style={{ color: '#6b7280', display: 'block', fontFamily: 'monospace', fontSize: '0.8rem' }}>[{item.date}]</span>
-                                    <a href={`/news/${item.slug}.html`} style={{color: '#d1d5db', textDecoration: 'none'}} className="hover:text-[#00f3ff] transition-colors">{item.title}</a>
-                                </li>
-                            )) : <li style={{color:'#666', fontSize:'0.8rem'}}>等待基质同步...</li>}
-                        </ul>
-                    </div>
-
-                    {/* 2. 版本发布频道 */}
-                    <div className="card" style={{ padding: '20px', background: 'rgba(255,255,255,0.02)' }}>
-                        <h3 style={{ color: 'var(--neon-peach)', borderBottom: '1px solid #333', paddingBottom: '10px', fontSize: '1.2rem', margin: 0 }}>🚀 版本发布</h3>
-                        <ul style={{ listStyle: 'none', marginTop: '15px' }}>
-                            {newsData.release?.length > 0 ? newsData.release.map((item: any) => (
-                                <li key={item.slug} style={{ marginBottom: '12px', fontSize: '0.9rem', lineHeight: '1.4' }}>
-                                    <span style={{ color: '#6b7280', display: 'block', fontFamily: 'monospace', fontSize: '0.8rem' }}>[{item.date}]</span>
-                                    <a href={`/release/${item.slug}.html`} style={{color: '#d1d5db', textDecoration: 'none'}} className="hover:text-[#ff6b81] transition-colors">{item.title}</a>
-                                </li>
-                            )) : <li style={{color:'#666', fontSize:'0.8rem'}}>等待基质同步...</li>}
-                        </ul>
-                    </div>
-
-                    {/* 3. 白皮书频道 */}
-                    <div className="card" style={{ padding: '20px', background: 'rgba(255,255,255,0.02)' }}>
-                        <h3 style={{ color: '#ffbd2e', borderBottom: '1px solid #333', paddingBottom: '10px', fontSize: '1.2rem', margin: 0 }}>📜 白皮书与公约</h3>
-                        <ul style={{ listStyle: 'none', marginTop: '15px' }}>
-                            {newsData.whitepaper?.length > 0 ? newsData.whitepaper.map((item: any) => (
-                                <li key={item.slug} style={{ marginBottom: '12px', fontSize: '0.9rem', lineHeight: '1.4' }}>
-                                    <span style={{ color: '#6b7280', display: 'block', fontFamily: 'monospace', fontSize: '0.8rem' }}>[{item.date}]</span>
-                                    <a href={`/whitepaper/${item.slug}.html`} style={{color: '#d1d5db', textDecoration: 'none'}} className="hover:text-[#ffbd2e] transition-colors">{item.title}</a>
-                                </li>
-                            )) : <li style={{color:'#666', fontSize:'0.8rem'}}>等待基质同步...</li>}
-                        </ul>
-                    </div>
-
-                    {/* 4. 资料频道 */}
-                    <div className="card" style={{ padding: '20px', background: 'rgba(255,255,255,0.02)' }}>
-                        <h3 style={{ color: '#27c93f', borderBottom: '1px solid #333', paddingBottom: '10px', fontSize: '1.2rem', margin: 0 }}>💾 资料与模型</h3>
-                        <ul style={{ listStyle: 'none', marginTop: '15px' }}>
-                            {newsData.resource?.length > 0 ? newsData.resource.map((item: any) => (
-                                <li key={item.slug} style={{ marginBottom: '12px', fontSize: '0.9rem', lineHeight: '1.4' }}>
-                                    <span style={{ color: '#6b7280', display: 'block', fontFamily: 'monospace', fontSize: '0.8rem' }}>[{item.date}]</span>
-                                    <a href={`/resource/${item.slug}.html`} style={{color: '#d1d5db', textDecoration: 'none'}} className="hover:text-[#27c93f] transition-colors">{item.title}</a>
-                                </li>
-                            )) : <li style={{color:'#666', fontSize:'0.8rem'}}>等待基质同步...</li>}
-                        </ul>
-                    </div>
-                </div>
+                <CentralHubNov2026 lang={lang} newsData={newsData} />
             </section>
 
             {/* 潜态记忆蓝图轮播图 */}

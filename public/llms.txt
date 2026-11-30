@@ -36,3 +36,23 @@ The world-model site at https://www.taohuayuan.world does not store the book man
 - VOL.10 https://www.taohuayuan.world/CyberTianfu → https://www.taocross.world/CyberTianfu
 
 Embed a source page with `?embed=true`. The parent may post `{ type: "TAOCROSS_SET_LANG", lang }` and should listen for `{ type: "TAOCROSS_EMBED_RESIZE", height }`.
+
+## Central hub documents (November 2026)
+
+Illustrated Markdown for the homepage hub. Each file is served from this site.
+
+- https://www.taohuayuan.world/hub-docs/news/2026-11-30-taocross-launch-cn.md
+- https://www.taohuayuan.world/hub-docs/news/2026-11-30-taocross-launch-en.md
+- https://www.taohuayuan.world/hub-docs/news/2026-11-28-cctv-zhishuohuaxia.md
+- https://www.taohuayuan.world/hub-docs/news/2026-11-22-red-anchor-observer.md
+- https://www.taohuayuan.world/hub-docs/releases/2026-11-30-federation-engine-v2.md
+- https://www.taohuayuan.world/hub-docs/releases/2026-11-26-virtual-town-v1.md
+- https://www.taohuayuan.world/hub-docs/releases/2026-11-18-s2rb-v3-genesis.md
+- https://www.taohuayuan.world/hub-docs/releases/2026-11-10-taocross-mcp-portal.md
+- https://www.taohuayuan.world/hub-docs/whitepapers/2026-11-29-three-laws-silicon-cn.md
+- https://www.taohuayuan.world/hub-docs/whitepapers/2026-11-29-three-laws-silicon-en.md
+- https://www.taohuayuan.world/hub-docs/whitepapers/2026-11-24-s2rb-bifrost-spec-v3.md
+- https://www.taohuayuan.world/hub-docs/whitepapers/2026-11-16-virtual-town-cdu6a-covenant.md
+- https://www.taohuayuan.world/hub-docs/materials/2026-11-30-decalogy-100-editions.md
+- https://www.taohuayuan.world/hub-docs/materials/2026-11-29-ancient-town-6-scrolls-svg.md
+- https://www.taohuayuan.world/hub-docs/materials/2026-11-25-l0-void-lab-schnauzer-data.md
