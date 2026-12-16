@@ -19,6 +19,20 @@ export interface CentralHubEntry {
 
 export const CENTRAL_HUB_NOV2026_ENTRIES: CentralHubEntry[] = [
   {
+    "id": "wp-20261216-s2-jepa-world-model",
+    "category": "whitepapers",
+    "date": "2026-12-16",
+    "lang": "both",
+    "filename": "2026-12-16-s2-jepa-world-model.md",
+    "titleCn": "《超越视觉孤岛：S2-JEPA——基于十四维空间张量与具境智能的联合嵌入世界预测模型》中英双语论文与 P-SADL 参考代码发布",
+    "titleEn": "Beyond the Ego-Visual Island: S2-JEPA 14D Spatial Tensor & Em-situ Joint-Embedding World Model (Bilingual Paper & P-SADL Code)",
+    "externalUrl": "https://www.taohuayuan.world",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/card1_diagnosis_inflection.png",
+    "markdown": "# 超越视觉孤岛：S2-JEPA——基于十四维空间张量与具境智能的联合嵌入世界预测模型\n\n> **发布日期**：2026-12-16 ｜ **联合署名**：桃花源世界模型研究员 & RobotZero ｜ **在线交互门户**：[/S2-JEPA](/S2-JEPA)\n\n![S2-JEPA 核心诊断与全同物体世界线消歧实测](/S2-JEPA/card1_diagnosis_inflection.png)\n\n针对 2026 年末纯视觉 JEPA 在多步长程规划（16.7%）与多相同外观物体识别（0% 表征简并坍缩）上的结构性盲区，桃花源世界模型研究团队正式发布 **S2-JEPA（Spatial-Squared Joint-Embedding Predictive Architecture）** 中英双语研究长文、A4/手机版学术 PDF、LaTeX 源码及 `s2_jepa_psadl.py` 开源参考实现：\n\n1. **9.6 m³ SSSU 空间原子 + 14 维全息空间张量供给**：融合显性六要素与隐性八要素，以 **P-SADL 物理守恒防坍缩损失**锚定真实能量流形。\n2. **UWB + 77GHz 毫米波盲感知 + 22位 S2-DID 世界线锚定**：零摄像头捍卫隐私，在 K=5 全同白杯遮挡交叉实测中将追踪准确率从纯视觉的 20% 提升至 **100%**。\n3. **具境三级空间大脑解耦 & JEPA × TDOG 剔除对偶**：开放无感康养、人形机器人零 SLAM 外脑、车路云 V2X、流程工业多场阻断与地外极限栖息地五大跨学科新赛道。\n\n- 📥 [下载中文学术论文 PDF](/S2-JEPA/S2-JEPA_Paper_v1.0_CN.pdf) ｜ [Download English Preprint PDF](/S2-JEPA/S2-JEPA_Paper_v1.0_EN.pdf) ｜ [下载 P-SADL 参考代码](/S2-JEPA/s2_jepa_psadl.py)",
+    "mdPublicUrl": "/hub-docs/whitepapers/2026-12-16-s2-jepa-world-model.md"
+  },
+  {
     "id": "news-20261130-taocross-cn",
     "category": "news",
     "date": "2026-11-30",

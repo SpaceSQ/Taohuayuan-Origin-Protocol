@@ -1,0 +1,52 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,amsthm,bm}
+\usepackage{geometry}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\geometry{left=2.3cm,right=2.3cm,top=2.5cm,bottom=2.5cm}
+\newtheorem{conjecture}{Conjecture}
+
+\title{\textbf{Beyond the Ego-Visual Island: S2-JEPA, a Joint-Embedding Spatial World Model Grounded in 14D Holistic Tensors and Em-situ Intelligence}\\[6pt]
+\large Rethinking Representation Supply, Identical-Object Degeneracy, and Non-Visual World Prediction}
+\author{Research Fellow, Taohuayuan World Model (S2 Open Research Team / RobotZero)\\
+\texttt{https://taohuayuan.world} \quad \texttt{https://robotzero.com}}
+\date{December 16, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Joint-Embedding Predictive Architectures (JEPA) model world dynamics directly in abstract representation space, bypassing pixel- or token-level reconstruction. While late-2026 advances such as supply-side anti-collapse regularization (SADL) and search-free System-0 policies (INTACT) have compressed single-step action inference to milliseconds, independent multi-step reproductions expose severe structural limits: 16.7\% accuracy across 40 multi-step robotic tasks and 0\% collapse on several multi-identical-object subtasks. From first principles of physics and information theory, we show that these failures stem from \emph{Ego-Visual Centrism} and \emph{unstructured continuous-space rollouts}. Building on Smart Space Science and the Taohuayuan World Model, we propose \textbf{S2-JEPA (Spatial-Squared JEPA)}, which discretizes 3D environments into isomorphic $2.0\text{m}\times 2.0\text{m}\times 2.4\text{m}$ ($9.6\text{m}^3$) Smart Space Standard Units (SSSUs), enriches encoder supply with a \textbf{14D Holistic Spatial Tensor} and \textbf{UWB + 77GHz FMCW blind sensing bound to 22-character S2-DID worldline identities}, offloads world-modeling compute into ambient architecture (\textbf{Em-situ Intelligence}), and extends agency to Dynamic Object Generation (\textbf{TDOG}). We formalize three falsifiable conjectures, an SSSU-grounded Recursive Self-Improvement (\textbf{S2-RSI}) loop, and five cross-disciplinary research tracks.
+\end{abstract}
+
+\section{Introduction: The Late-2026 JEPA Inflection}
+Following intense community debate on December 13, 2026 regarding whether JEPA has been "completely solved''—and Yann LeCun's measured "We'll see the results''—separating verified engineering milestones from open physical bottlenecks is urgent. Verified open-source milestones such as INTACT (\texttt{arXiv:2607.26056}, 2.9--5.5 ms zero-search inference) and SADL (0\% collapse across 10 seeds) validate latent action conditioning locally. Yet multi-step rollout drift (3$\times$ error amplification at 10 steps in V-JEPA 2-AC) and 0\% identical-object degeneracy prove that optimizing visual losses without spatial discretization and non-visual multi-field supply cannot recover the causal manifold of physical reality.
+
+\section{First-Principles Diagnosis of Ego-Visual Centrism}
+Let $I_t = \Pi_{\text{opt}}(\mathcal{W}_t)$ denote 2D optical projection of true world state $\mathcal{W}_t$. The vast null space $\ker(\Pi_{\text{opt}})$ induces: (1) \emph{Thermodynamic \& Field Unobservability} (blindness to temperature, $\text{O}_2/\text{CO}_2$, VOCs, RF SNR, mass, friction, and privacy-prohibited dark bedrooms/wards); (2) \emph{Identical-Object Degeneracy} ($z(o_1)\approx\dots\approx z(o_K)$ creating symmetric energy minima); and (3) \emph{Unbounded Rollout Drift \& Metric Distortion}.
+
+\section{S2-JEPA Formalization: 14D Tensors, P-SADL, and Em-situ Hierarchy}
+Over a SpaceSQ adjacency graph $\mathcal{G}_t=(\mathcal{V}_t,\mathcal{E}_t)$ of $9.6\text{m}^3$ SSSUs, each cell $\Omega_i$ encodes:
+\begin{equation}
+  \mathbf{z}_{i,t} = f_\theta\big(\mathbf{X}_{i,t} \odot \mathbf{m}_c, \; \mathcal{O}_{i,t}\big), \quad \mathcal{O}_{i,t} = \big\{(d_k \in \Sigma^{22}, \mathbf{p}_{k,t}, \mathbf{v}_{k,t}, \boldsymbol{\psi}_{k,t})\big\}_{k=1}^{K_i}
+\end{equation}
+where $\mathbf{X}_{i,t} = [\mathbf{X}_{i,t}^{\text{exp}} \oplus \mathbf{X}_{i,t}^{\text{imp}}]$ spans Core 6 Explicit Streams (\texttt{Lumina}, \texttt{Atmos}, \texttt{Acoustic}, \texttt{Wave/Momentum}, \texttt{Energy}, \texttt{UWB+77GHz SpatialStream}) and Implicit 8 Conservation Fields (\texttt{BaseAir}, \texttt{Pressure}, \texttt{Odor}, \texttt{Tactile/Vibration}, \texttt{Magnetic}, \texttt{Gravity}, \texttt{Hydro/Biomass}, \texttt{Chronicle/Sovereignty}). Persistent 22-character \texttt{S2-DID} worldline tokens $d_k$ enforce strict identity orthogonality across visually identical objects.
+
+Training optimizes \textbf{P-SADL (Physics-Grounded Supply Anti-Collapse Loss)}:
+\begin{equation}
+  \mathcal{L}_{\text{S2-JEPA}} = \sum_{i \in \mathcal{V}_t} \big\| \hat{\mathbf{z}}_{i,t+1} - \operatorname{sg}(\mathbf{z}_{i,t+1}) \big\|_1 + \alpha \mathcal{L}_{\text{SADL}}(\{\mathbf{z}_{i,t}\}) + \beta \sum_{i \in \mathcal{V}_t} \Big\| \nabla\cdot\mathbf{J}_{\text{Pivots}}(\mathbf{z}_{i,t},\mathbf{a}_{i,t}) + \frac{\partial \mathbf{E}_{14\text{D}}}{\partial t} - \mathbf{C}_{14\times 14}\mathbf{E}_{14\text{D}} \Big\|_2^2
+\end{equation}
+Compute decouples into \textbf{System 2} (2.4m Robot Base LLM + L0 Silicon Three Laws), \textbf{System 1} (SpaceSQ Graph-JEPA + Shared Spatial Bus), and \textbf{System 0} (2--5 ms zero-SLAM Em-situ INTACT reflexes across furniture robots, Five Pivots, and guest humanoids), establishing an exact duality between JEPA \emph{perceptual representation culling} and TDOG \emph{haptic-horizon physics culling}.
+
+\section{Three Falsifiable Conjectures and S2-RSI}
+\begin{conjecture}[Physical Completeness of Supply]
+Across $K\ge 2$ optically isomorphic entities differing in non-optical states or history, passive optical policies decay as $\mathcal{O}(K^{-M})$ over $M$ occlusion crossings, whereas 14D field supply + S2-DID worldlines preserve $\Omega(1)$ invariance.
+\end{conjecture}
+\begin{conjecture}[Latent Metric--Free Energy Isomorphism]
+Under P-SADL conservation regularization, induced Riemannian geodesic distance $d_{\mathcal{M}}(\mathbf{z}_a,\mathbf{z}_b)$ converges monotonically to minimum thermodynamic dissipation work plus homeostatic ESC deviation.
+\end{conjecture}
+\begin{conjecture}[SSSU-Grounded S2-RSI Convergence]
+Combining inner-ring counterfactual dreaming, mid-ring micro-perturbation physical grounding in real $9.6\text{m}^3$ SSSUs, and outer-ring federated aggregation prevents synthetic model collapse as generation $n\to\infty$.
+\end{conjecture}
+
+\end{document}

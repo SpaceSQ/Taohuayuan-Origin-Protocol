@@ -13,6 +13,10 @@ const nextConfig = {
         { source: "/S2RB/", destination: "/S2RB/index.html" },
         { source: "/s2RB", destination: "/S2RB/index.html" },
         { source: "/s2RB/", destination: "/S2RB/index.html" },
+        { source: "/S2-JEPA", destination: "/S2-JEPA/index.html" },
+        { source: "/S2-JEPA/", destination: "/S2-JEPA/index.html" },
+        { source: "/s2-jepa", destination: "/S2-JEPA/index.html" },
+        { source: "/s2-jepa/", destination: "/S2-JEPA/index.html" },
       ],
       afterFiles: [
         { source: "/api/federation/:path*", destination: `${TAOCROSS_ORIGIN}/api/federation/:path*` },

@@ -414,6 +414,8 @@ export default function TaohuayuanLanding() {
                     <Link href="/taoyuan" className="en">Taoyuan</Link>
                     <Link href="/S2RB" className="cn">彩虹桥</Link>
                     <Link href="/S2RB" className="en">S2RB</Link>
+                    <a href="/S2-JEPA" className="cn" style={{color: 'var(--neon-peach)', fontWeight: 700}}>S2-JEPA论文</a>
+                    <a href="/S2-JEPA?lang=en" className="en" style={{color: 'var(--neon-peach)', fontWeight: 700}}>S2-JEPA</a>
                    <Link href="/CPAA" className="cn">AI物理对齐</Link>
                     <Link href="/CPAA" className="en">Changde AI Physical Alignment Architectur</Link>
                    <Link href="/Three-Laws" className="cn">硅基智能三定律</Link>
