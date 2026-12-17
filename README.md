@@ -15,7 +15,9 @@
 
 | 语言 (Language) | 格式 (Format) | 核心内容 (Key Updates) | 下载链接 (Download) |
 | :--- | :---: | :--- | :--- |
-| 🇨🇳 **S2-JEPA 中文论文 (2026.12)** | PDF / Code | 十四维空间张量、具境智能、P-SADL 守恒损失与三大猜想 | [📥 下载 S2-JEPA 中文版 PDF](./WHITE_PAPER/S2-JEPA_Paper_v1.0_CN.pdf) · [🐍 P-SADL 代码](./public/S2-JEPA/s2_jepa_psadl.py) |
+| 🇨🇳 **S2-JEPA 物理AI模型白皮书 V1.0 (2026.12.17)** | PDF / Python | 全尺度 X-SSS (2nm→2m)、泛化 S2-HAL 盲导、5秒 TDOG 空间生物推演与彩虹桥平行宇宙 | [📥 V1.0 中文白皮书 PDF](./WHITE_PAPER/S2-JEPA_Physical_AI_Whitepaper_v1.0_CN.pdf) · [🐍 V1.0 开源底座代码](./public/S2-JEPA/s2_jepa_physical_ai_v1.py) |
+| 🇺🇸 **S2-JEPA Physical AI Whitepaper V1.0** | PDF / TeX | Scale-Invariant X-SSS, Generalized S2-HAL, +5s TDOG Rollouts & S2RB Multiverse | [📥 V1.0 English PDF](./WHITE_PAPER/S2-JEPA_Physical_AI_Whitepaper_v1.0_EN.pdf) · [📜 TeX](./public/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_EN.tex) |
+| 🇨🇳 **S2-JEPA 先导学术论文 (2026.12.16)** | PDF / Code | 十四维空间张量、具境智能、P-SADL 守恒损失与三大猜想 | [📥 下载 S2-JEPA 中文版 PDF](./WHITE_PAPER/S2-JEPA_Paper_v1.0_CN.pdf) · [🐍 P-SADL 代码](./public/S2-JEPA/s2_jepa_psadl.py) |
 | 🇺🇸 **S2-JEPA English Preprint** | PDF / TeX | 14D Spatial Tensors, Em-situ AI, S2-DID & S2-RSI | [📥 Download S2-JEPA English PDF](./WHITE_PAPER/S2-JEPA_Paper_v1.0_EN.pdf) · [📜 TeX](./public/S2-JEPA/S2-JEPA_Paper_v1.0_EN.tex) |
 | 🇨🇳 **中文版 (Chinese)** | PDF | 物理锚点机制、S2-DID 规范、潜态记忆基质 | [📥 下载 V1.1 中文白皮书](./WHITE_PAPER/Taohuayuan_Incarnation_Protocol_v1.1_CN.pdf) |
 | 🇺🇸 **英文版 (English)** | PDF | Physical Anchors, S2-DID, The Latent Substrate | [📥 Download V1.1 English](./WHITE_PAPER/Taohuayuan_Incarnation_Protocol_v1.1_EN.pdf) |

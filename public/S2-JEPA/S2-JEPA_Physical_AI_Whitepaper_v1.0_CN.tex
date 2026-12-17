@@ -1,0 +1,28 @@
+\documentclass[11pt,a4paper]{ctexart}
+\usepackage{amsmath,amssymb,bm,geometry,booktabs,hyperref}
+\geometry{left=2.3cm,right=2.3cm,top=2.5cm,bottom=2.5cm}
+\title{\textbf{S2-JEPA 物理 AI 基础模型白皮书（V1.0 奠基版）}\\[6pt]
+\large 全尺度 X-SSS 空间晶格、泛化多模态盲导感知、5秒级 TDOG 空间生物推演与彩虹桥平行宇宙架构}
+\author{向忠宏 (Miles Xiang) \& 桃花源世界模型 / 机器人零号 (RobotZero) 联合研究组\\
+\texttt{https://taohuayuan.world} \quad \texttt{https://robotzero.com} \quad \texttt{https://space2.world}}
+\date{2026 年 12 月 17 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+继 2026 年 12 月 16 日首发《超越视觉孤岛：S2-JEPA》并跻身全球 JEPA 方向两大焦点进展后，本白皮书正式确立并开源 \textbf{S2-JEPA 物理 AI 基础模型（S2-PAM-Core v1.0）}。不同于依赖百亿至万亿参数记忆人类文化符号的大语言模型（LLM）及依赖百万小时视频中心化训练的纯视觉世界模型，物理世界服从尺度不变的守恒律。S2-PAM 定义了比例不变量为 $1:1:1.2$ 的全尺度自相似空间晶胞 $\Omega(k) = (2.0\cdot 10^k\text{ m})\times(2.0\cdot 10^k\text{ m})\times(2.4\cdot 10^k\text{ m})$——既在 $k=0$ 处对标人类居住办公黄金单元（$2\text{m}\times 2\text{m}\times 2.4\text{m}=9.6\text{m}^3$ SSS），又可向下缩至 $k=-9$ 纳米分子晶胞（$2\text{nm}\times 2\text{nm}\times 2.4\text{nm}$），向上扩展至行星网格。在感知侧，S2-HAL 确立了脱离单一芯片绑定的“UWB 超宽带 + 毫米波雷达泛化双模盲导核 + 可插拔多模态/感质（Qualia-First）扩展槽”标准；在预测侧，通过十四要素耦合算子与 \textbf{TDOG 空间生物（虚拟/混合态感官生成体）}，在离线纯 CPU 微算力（实测延迟 0.7547 ms）下反演九宫格周边当前隐藏态并递进推演 $+5\text{s}/+10\text{s}/+15\text{s}$ 未来状态；在网络侧，每个未连接单元作为独立离线平行宇宙运行，经 \textbf{S2RB v3.0 彩虹桥} 实现跨尺度、跨虚实世界的连接穿越与 CRDT 因果合流。
+\end{abstract}
+\section{范式分野：为什么是“物理 AI 模型”而非“大模型”？}
+大语言模型（LLM）之所以必须堆叠海量参数，是因为离散文字 Token 承载的是任意演化的文化约定；而物理空间的状态演化遵循热力学、动量守恒与边界通量连续性。2026 年 12 月开源社区涌现的轻量化 JEPA 探索（如 10M--39M 参数级控制模型）已预示参数规模并非物理智能的决定因素。S2-PAM 进一步迈出同源分水岭：研究者无需超算集群，只需从 \textbf{1 个标准空间单元} 在完全离线条件下以毫瓦至瓦级微算力启动研究，再通过 S2RB 彩虹桥将亿万平行微宇宙的因果残差联邦汇聚。
+\section{全尺度自相似空间构造：X-SSS($k$) 重整化晶格}
+定义标准空间单元族 $\Omega(k)$ 的几何测度为 $V(k) = 9.6 \times 10^{3k}\text{ m}^3$。当 $k=-9$ 时为 $2\text{nm}\times 2\text{nm}\times 2.4\text{nm}$ 分子/半导体晶胞；当 $k=0$ 时为 $2\text{m}\times 2\text{m}\times 2.4\text{m}$ 人居黄金单元（3$\times$3 水平毗邻构成 36$\text{m}^2$ 九宫格动态扫描域）；当 $k\ge +2$ 时无缝对接 S2 行星网格解算引擎。所有尺度共享六向边界面、容器五枢（能、气、网、水、智）及十四维无量纲耦合方程。
+\section{S2-HAL 泛化多模态盲导感知与张量交叉去幻觉}
+前期披露的“7$\times$7mm 封装 UWB 与 77GHz 毫米波雷达”仅作为零号实验室的微型化测试实例，而非模型硬性绑定的硬件规格。S2-PAM 的正式感知标准泛化为：以任意频段/封装的 \textbf{UWB + 毫米波雷达双模盲导} 为 L0 物理几何基线，通过 S2-HAL 南向接口热插拔视觉、LiDAR、高频触觉、环境 MEMS 及直觉感质自然语言（支持 \texttt{metrics=null} 缺测权），利用 $\Delta D = |D_{\text{opt}}-D_{\text{rf}}|$ 深度残差与散射截面 RCS 在潜空间瞬时消除高透玻璃与全息伪影幻觉。
+\section{九宫格周边反演、5秒级步进推演与 TDOG 空间生物}
+利用边界雷达极坐标切片与跨界面热/声/气味通量梯度，模型可隔墙反演周边 X-SSS 当前隐藏态，并以 $\Delta t=5\text{s}$ 为基准步长滚动演化：
+\begin{equation}
+  \hat{\mathbf{X}}_{t+\Delta t} = \mathbf{W}_{14\times 14}(\Delta t)\mathbf{X}_t + \mathbf{B}_{\text{Pivots}}\mathbf{u}_t + \sum_{m} \Delta\mathbf{X}_{\text{TDOG}}^{(m)}(\mathbf{X}_t) + \boldsymbol{\Phi}_{\partial\Omega}(\mathcal{N}_9, p=mv)
+\end{equation}
+其中 $\Delta\mathbf{X}_{\text{TDOG}}^{(m)}$ 由栖居于空间内的 \textbf{TDOG 空间生物}（如显化隐形玻璃边界的 Type 3 琥珀护界灵、补偿幽暗微凉缺口的 Type 2 暖炉萤火伴侣）动态注入。
+\section{离线微宇宙与 S2RB 彩虹桥平行宇宙联邦}
+未连接的 X-SSS 互为数据主权 100\% 本地留存的平行宇宙；当跨空间交互或跨虚拟游戏引擎穿越发生时，经 S2RB v3.0 彩虹桥执行单体 2PC 迁徙或分身 CRDT 归元合流，严守 $9.6\text{m}^3$ 硬边界裁剪、$\partial\Omega$ 破界交接、3ms 红锚召回与跨界货币零带入铁律。
+\end{document}

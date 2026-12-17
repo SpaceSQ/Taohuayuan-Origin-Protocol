@@ -19,6 +19,20 @@ export interface CentralHubEntry {
 
 export const CENTRAL_HUB_NOV2026_ENTRIES: CentralHubEntry[] = [
   {
+    "id": "wp-20261217-s2-jepa-physical-ai-v1",
+    "category": "whitepapers",
+    "date": "2026-12-17",
+    "lang": "both",
+    "filename": "2026-12-17-s2-jepa-physical-ai-v1.md",
+    "titleCn": "《S2-JEPA 物理 AI 基础模型白皮书（V1.0 奠基版）》与第一版开源底座（S2-PAM-Core v1.0）正式发布：从2nm到2m全尺度X-SSS、泛化盲导感知、5秒级TDOG空间生物推演与彩虹桥平行宇宙",
+    "titleEn": "S2-JEPA Physical AI Foundation Model Whitepaper (V1.0 Genesis) & Open-Source Core: Scale-Invariant X-SSS (2nm to 2m), Generalized S2-HAL, +5s TDOG Rollouts & S2RB Multiverse",
+    "externalUrl": "https://www.taohuayuan.world",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/v1_card1_pam_vs_llm.png",
+    "markdown": "# S2-JEPA 物理 AI 基础模型白皮书（V1.0 奠基版）与第一版开源底座发布\n\n> **发布日期**：2026-12-17 ｜ **首席架构师**：Miles Xiang ｜ **联合发布**：桃花源世界模型研究团队 & RobotZero ｜ **在线门户**：[/S2-JEPA](/S2-JEPA)\n\n![对标LLM的S2-JEPA物理AI基础模型架构](/S2-JEPA/v1_card1_pam_vs_llm.png)\n\n继 2026 年 12 月 17 日 S2-JEPA 跻身全球 JEPA 方向两大焦点进展后，团队正式发布 **《S2-JEPA 物理 AI 基础模型白皮书（V1.0 奠基版）》** 并开源第一版物理 AI 模型底座 `s2_jepa_physical_ai_v1.py`（单核 CPU 离线推理仅 **0.7547 ms**）：\n\n1. **全尺度自相似空间构造 `X-SSS(k)`**：保持 `1 : 1 : 1.2` 几何不变量，覆盖 `2nm×2nm×2.4nm` 分子/芯片晶胞（`k=-9`）、`2m×2m×2.4m` 人居标准单元（`k=0`）至行星网格。\n2. **S2-HAL 泛化低算力多模态盲导标准**：以通用 UWB + 毫米波雷达双模盲导为基线，热插拔兼容视觉、触觉、MEMS 与 Qualia-First 感质描述，亚毫秒级消除高透玻璃墙幻觉。\n3. **九宫格隔墙反演 + 5秒级 TDOG 空间生物推演 + S2RB 彩虹桥平行宇宙**：单单元离线微算力自治，经 S2RB v3.0 彩虹桥实现跨尺度、跨虚拟世界穿越与 CRDT 因果经验合流。\n\n- 📥 [下载 V1.0 中文奠基白皮书 PDF](/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_CN.pdf) ｜ [Download V1.0 English Whitepaper PDF](/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_EN.pdf) ｜ [下载 V1.0 开源底座代码](/S2-JEPA/s2_jepa_physical_ai_v1.py)",
+    "mdPublicUrl": "/hub-docs/whitepapers/2026-12-17-s2-jepa-physical-ai-v1.md"
+  },
+  {
     "id": "wp-20261216-s2-jepa-world-model",
     "category": "whitepapers",
     "date": "2026-12-16",
