@@ -8,6 +8,125 @@ import path from 'node:path';
 const ROOT = process.cwd();
 
 const HUB_ITEMS = [
+// === DEC_2026_S2_JEPA_START ===
+  {
+    "id": "news-20261217-qwen-top2-pam-opensource",
+    "category": "news",
+    "date": "2026-12-17",
+    "lang": "both",
+    "filename": "2026-12-17-s2-jepa-top2-pam-opensource.md",
+    "titleCn": "S2-JEPA 跻身全球 JEPA 方向两大核心突破焦点，桃花源联合机器人零号（robot0.com）今日正式开源物理 AI 基础模型底座（S2-PAM-Core v1.0）",
+    "titleEn": "S2-JEPA Named Among Top-2 Global JEPA Breakthroughs; Taohuayuan & RobotZero (robot0.com) Open-Source S2-PAM-Core v1.0 Physical AI Foundation Model",
+    "externalUrl": "https://www.robot0.com",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/v1_card1_pam_vs_llm.png",
+    "markdown": "# S2-JEPA 跻身全球 JEPA 方向两大核心突破焦点，桃花源联合机器人零号（robot0.com）正式开源物理 AI 基础模型底座（S2-PAM-Core v1.0）\n\n> **发布日期**：2026-12-17 ｜ **联合发布**：桃花源世界模型研究团队 × 机器人零号 ([www.robot0.com](https://www.robot0.com)) ｜ **在线门户**：[/S2-JEPA](/S2-JEPA)\n\n![对标大语言模型（LLM）的 S2-JEPA 物理 AI 基础模型架构对照](/S2-JEPA/v1_card1_pam_vs_llm.png)\n\n2026 年 12 月 17 日，在主流 AI 大模型科技动态检索（如通义千问全球 JEPA 进展追踪）中，桃花源世界模型团队联合机器人零号（`robot0.com`）提出的 **S2-JEPA** 已与全球开源社区轻量化 JEPA 复现潮（10M–39M 参数级控制模型）并列成为**该领域两大焦点突破**。\n\n乘势而上，团队今日正式发布 **《S2-JEPA 物理 AI 基础模型白皮书（V1.0 奠基版）》** 并开源第一代物理 AI 底座代码 **`S2-PAM-Core v1.0`（`s2_jepa_physical_ai_v1.py`）**：\n\n1. **物理 AI 模型 vs. 传统大模型（LLM）**：LLM 依靠百亿参数死记任意文化符号，而 S2-PAM 立足尺度不变的物理守恒律，无需 GPU 集群与互联网，从 **1 个标准空间单元** 即可在单核 CPU 上以 **0.7547 ms** 离线运行。\n2. **全尺度 X-SSS 空间晶格（2nm 至 2m 至行星网格）**：保持 `1 : 1 : 1.2` 比例不变量，覆盖 `2nm × 2nm × 2.4nm` 分子/半导体晶胞、`2m × 2m × 2.4m` 人居黄金空间与行星级网格。\n3. **泛化 S2-HAL 双模盲导感知与 5 秒级 TDOG 空间生物推演**：明确 `7×7mm UWB + 77GHz` 仅为实验室测试实例，泛化支持任意频段 UWB+毫米波盲导核与可插拔多模态/感质（Qualia-First）槽位，实现隔墙九宫格隐藏态反演及 `+5s / +10s / +15s` TDOG 空间生物协同演化，并经 **S2RB v3.0 彩虹桥** 实现多空间与跨虚拟引擎连接汇聚。\n\n- 📘 **V1.0 中文奠基白皮书 PDF**：[/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_CN.pdf](/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_CN.pdf)\n- 📘 **V1.0 English Whitepaper PDF**：[/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_EN.pdf](/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_EN.pdf)\n- 🐍 **下载 V1.0 开源底座代码**：[/S2-JEPA/s2_jepa_physical_ai_v1.py](/S2-JEPA/s2_jepa_physical_ai_v1.py)\n- 🤖 **机器人零号联合门户**：[https://www.robot0.com](https://www.robot0.com)"
+  },
+  {
+    "id": "news-20261216-beyond-ego-visual-debut",
+    "category": "news",
+    "date": "2026-12-16",
+    "lang": "both",
+    "filename": "2026-12-16-beyond-ego-visual-s2-jepa.md",
+    "titleCn": "超越视觉孤岛：桃花源世界模型联合机器人零号（robot0.com）首发 S2-JEPA 十四维空间世界预测模型，开辟非视觉多物理场新赛道",
+    "titleEn": "Beyond the Ego-Visual Island: Taohuayuan World Model & RobotZero (robot0.com) Debut S2-JEPA 14D Non-Visual Multi-Physics Spatial World Model",
+    "externalUrl": "https://www.robot0.com",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/card1_diagnosis_inflection.png",
+    "markdown": "# 超越视觉孤岛：桃花源发布 S2-JEPA 十四维空间世界预测模型\n\n> **发布日期**：2026-12-16 ｜ **联合署名**：桃花源世界模型研究员 & 机器人零号 ([www.robot0.com](https://www.robot0.com)) ｜ **研究门户**：[/S2-JEPA](/S2-JEPA)\n\n![传统本体视觉 JEPA 三大退化与 S2-JEPA 全同物体世界线消歧实测](/S2-JEPA/card1_diagnosis_inflection.png)\n\n面对 2026 年 12 月中旬全球 AI 学界围绕“联合嵌入预测架构（JEPA）”的技术争论，桃花源世界模型研究团队联合机器人零号（`robot0.com`）从物理学与信息论第一性原理指出：纯视觉路线在多步长程规划（成功率约 16.7%）与多相同外观物体识别（跌至 0% 表征简并）上的瓶颈，源于将三维多物理场世界窄化为二维相机光学投影的**“本体视觉中心主义（Ego-Visual Centrism）”**。\n\n为此，团队正式首发《超越视觉孤岛：S2-JEPA》中英双语学术论文与开源验证代码 `s2_jepa_psadl.py`：\n- **9.6 m³ SSSU 空间离散化 + 十四维全息空间张量**：融合显性六要素与隐性八要素，弥补纯视觉对温差、气压、VOC 气味、摩擦与功耗的失明。\n- **22 位 S2-DID 世界线身份锚定**：在 `K=5` 全同白杯遮挡交叉基准测试中，将目标区分准确率从纯视觉的 20.0% 提升至 **100.0%**。\n- **具境三级空间大脑（System 2 / 1 / 0）解耦**：通过室内空间共享数据总线为端侧无摄像头康养机器人、家具底盘及外来人形机器人卸载 80% 以上机载视觉 SLAM 功耗。"
+  },
+  {
+    "id": "rel-20261217-s2-pam-core-v1",
+    "category": "releases",
+    "date": "2026-12-17",
+    "lang": "both",
+    "filename": "2026-12-17-s2-pam-core-v1-release.md",
+    "titleCn": "S2-JEPA 物理 AI 基础模型底座第一版（S2-PAM-Core v1.0）正式开源：支持 2nm→2m 全尺度 X-SSS、S2-HAL 泛化盲导与 0.75ms 离线 5秒级 TDOG 推演",
+    "titleEn": "S2-JEPA Physical AI Foundation Model Core v1.0 (S2-PAM-Core v1.0) Open-Source Release: 2nm–2m X-SSS Lattice, Generalized S2-HAL & 0.75ms Offline +5s TDOG Rollouts",
+    "externalUrl": "https://github.com/SpaceSQ/Taohuayuan-Origin-Protocol",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/v1_card3_hal_5s_tdog_rollout.png",
+    "markdown": "# S2-JEPA 物理 AI 基础模型底座第一版（S2-PAM-Core v1.0）正式开源发布\n\n> **版本号**：S2-PAM-Core v1.0 (`s2_jepa_physical_ai_v1.py`) ｜ **发布日期**：2026-12-17 ｜ **开源仓库**：[SpaceSQ/Taohuayuan-Origin-Protocol](https://github.com/SpaceSQ/Taohuayuan-Origin-Protocol)\n\n![S2-HAL 泛化多模态盲导感知、九宫格隔墙反演与 5 秒级 TDOG 空间生物推演实测](/S2-JEPA/v1_card3_hal_5s_tdog_rollout.png)\n\n### 核心工程模块特性\n1. **`XSSSUnit(scale_exponent=k)` 全尺度晶胞构造器**：支持 `k=-9`（`2nm × 2nm × 2.4nm` 纳米晶胞）至 `k=0`（`2m × 2m × 2.4m` 标准人居单元）再到 `k >= +2` 行星网格的无量纲同构实例化。\n2. **`S2HALPerceptionEngine` 泛化感知与去幻觉核**：内置暗光（`< 50 Lux`）视觉权重指数衰减、`|D_opt - D_rf|` 高透玻璃墙幻觉破除，以及兼容 `metrics=None` 的 Qualia-First 自然语言感质槽。\n3. **九宫格隔墙反演与 `+5s / +10s / +15s` TDOG 空间生物耦合器**：支持跨界面热/声/气味通量反演相邻空间隐藏动态，自动创生 Type-3「琥珀棱镜护界灵」与 Type-2「桃源暖炉萤火伴侣」参与多步状态预测。\n4. **`S2RBMultiverseBridge` 分布式桥接模块**：内置 CRDT 因果经验合流、Merkle-DAG 编年史哈希锁定及跨界原货币零带入防火墙。"
+  },
+  {
+    "id": "rel-20261216-s2-jepa-portal-psadl",
+    "category": "releases",
+    "date": "2026-12-16",
+    "lang": "both",
+    "filename": "2026-12-16-s2-jepa-dual-portal-v1.md",
+    "titleCn": "桃花源（taohuayuan.world）× 机器人零号（robot0.com）双站 /S2-JEPA 双语交互研究门户与 P-SADL 物理守恒验证套件 v1.0 上线",
+    "titleEn": "Taohuayuan (taohuayuan.world) × RobotZero (robot0.com) Dual-Site /S2-JEPA Bilingual Research Portal & P-SADL Verification Suite v1.0 Live",
+    "externalUrl": "https://www.robot0.com",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/card2_emsitu_3tier_arch.png",
+    "markdown": "# 桃花源 × 机器人零号（robot0.com）双站 /S2-JEPA 双语研究门户上线\n\n> **版本号**：S2-JEPA Portal v1.0 ｜ **发布日期**：2026-12-16 ｜ **双站入口**：[/S2-JEPA](/S2-JEPA) & [www.robot0.com](https://www.robot0.com)\n\n![具境智能三级空间大脑算力解耦架构](/S2-JEPA/card2_emsitu_3tier_arch.png)\n\n### 发布内容\n- **中英一键切换交互式学术门户（`/S2-JEPA`）**：原生内联高清矢量 SVG 公式与架构图谱，零外部 CDN 依赖，支持一键复制 BibTeX 学术引用。\n- **多终端矢量 PDF 出版矩阵**：同步提供中文 A4 学术版、英文 arXiv 预印本风格 A4 版以及专为移动端社群阅读定制的 9:16 竖屏大字号双语合订版 PDF。\n- **联合研究与战略投资接洽通道**：与机器人零号官网（`robot0.com`）研究合作（`/research`）及资助投资（`/funding`）双通道无缝打通。"
+  },
+  {
+    "id": "wp-20261217-s2-jepa-physical-ai-v1",
+    "category": "whitepapers",
+    "date": "2026-12-17",
+    "lang": "both",
+    "filename": "2026-12-17-s2-jepa-physical-ai-v1.md",
+    "titleCn": "《S2-JEPA 物理 AI 基础模型白皮书（V1.0 奠基版）》中英双语版：全尺度 X-SSS 空间晶格、泛化多模态盲导感知、5秒级 TDOG 空间生物推演与彩虹桥分布式架构",
+    "titleEn": "S2-JEPA Physical AI Foundation Model Whitepaper (V1.0 Genesis, Bilingual): Scale-Invariant X-SSS Lattice, Generalized S2-HAL, +5s TDOG Rollouts & S2RB Federation",
+    "externalUrl": "https://www.robot0.com",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/v1_card2_xsss_scale_invariance.png",
+    "markdown": "# 《S2-JEPA 物理 AI 基础模型白皮书（V1.0 奠基版）》\n\n> **发布日期**：2026-12-17 ｜ **首席架构师**：向忠宏 (Miles Xiang) ｜ **联合发布**：桃花源世界模型研究团队 × 机器人零号 ([www.robot0.com](https://www.robot0.com))\n\n![从 2 纳米分子晶胞到 2 米人居空间再到行星网格的全尺度 X-SSS 晶格](/S2-JEPA/v1_card2_xsss_scale_invariance.png)\n\n本白皮书确立了区别于传统百亿参数语言大模型（LLM）的 **S2-JEPA 物理 AI 基础模型（S2-PAM-Core v1.0）** 四大奠基规范：\n1. **全尺度自相似空间构造 `X-SSS(k)`**：比例恒为 `1 : 1 : 1.2`，体积 $V(k) = 9.6 \\times 10^{3k}\\text{ m}^3$，向下缩至 `2nm × 2nm × 2.4nm` 分子/芯片晶胞，居中对标 `2.0m × 2.0m × 2.4m` 人居标准空间，向上对接行星网格。\n2. **S2-HAL 泛化低算力多模态盲导标准**：以通用 UWB + 毫米波雷达双模盲导为物理底线，热插拔兼容视觉、触觉、MEMS 与直觉感质自然语言（支持 `metrics=null` 缺测权）。\n3. **九宫格周边反演与 5 秒级 TDOG 空间生物推演**：跨界面多要素反演隔墙动态，并以 `+5s` 基准步长协同演化虚拟/混合态 TDOG 空间生物。\n4. **离线单晶胞自治与 S2RB v3.0 彩虹桥连接规范**：支持单空间极小算力 100% 离线自治及跨空间、跨虚拟引擎 CRDT 因果经验合流。\n\n![单晶胞离线自治与 S2RB v3.0 彩虹桥跨空间连接架构](/S2-JEPA/v1_card4_s2rb_multiverse.png)\n\n- 📥 [下载 V1.0 中文奠基白皮书 PDF](/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_CN.pdf) ｜ [Download V1.0 English Whitepaper PDF](/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_EN.pdf) ｜ [手机竖屏双语版 PDF](/S2-JEPA/S2-JEPA_Physical_AI_Mobile_v1.0_CN_EN.pdf)"
+  },
+  {
+    "id": "wp-20261217-s2-hal-hardware-standard-v2",
+    "category": "whitepapers",
+    "date": "2026-12-17",
+    "lang": "both",
+    "filename": "2026-12-17-s2-hal-hardware-standard-v2.md",
+    "titleCn": "《S2-HAL 泛化双模盲导与具境空间智能硬件集成标准规范 V2.0》：通用 UWB+毫米波低算力盲导核、Qualia-First 感质槽与张量交叉去幻觉协议",
+    "titleEn": "S2-HAL Generalized Dual-Blind Navigation & Em-situ Hardware Integration Standard V2.0: Universal UWB+mmWave Core, Qualia-First Slots & Cross-Modal De-Hallucination",
+    "externalUrl": "https://www.robot0.com",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/v1_card3_hal_5s_tdog_rollout.png",
+    "markdown": "# 《S2-HAL 泛化双模盲导与具境空间智能硬件集成标准规范 V2.0》\n\n> **发布日期**：2026-12-17 ｜ **标准归属**：桃花源世界模型 & 机器人零号 ([www.robot0.com](https://www.robot0.com)) 硬件抽象层工作组\n\n![S2-HAL 泛化感知标准与跨模态张量去幻觉架构](/S2-JEPA/v1_card3_hal_5s_tdog_rollout.png)\n\n为保障 S2-JEPA 物理 AI 模型在消费电子、康养建筑与具身机器人产业中的最大硬件普适性，本规范正式明确：\n- **解绑单一芯片限制**：前期实验室采用的 `7×7mm UWB + 77GHz 毫米波雷达 SiP` 仅作为微型化实验室测试实例；标准层全面兼容 24GHz / 60GHz / 77GHz 等任意频段与封装形态的 UWB + 毫米波双模盲导模组。\n- **南向开放多模态与感质插槽**：统一 UART/WebSocket 毫米波点云、HTTP/gRPC 视觉与激光雷达、1000Hz EtherCAT 触觉力控、KNX/Matter/Modbus 容器五枢驱动，以及允许传感器缺测（`metrics=null`）的 Qualia-First 直觉感质输入。\n- **L0 物理安全与暗光去幻觉**：规定 `< 50 Lux` 暗光视觉权重动态衰减曲线、高透玻璃与全息伪影深度残差判据，以及 L0 干接点物理熔断保护机制。"
+  },
+  {
+    "id": "wp-20261216-s2-jepa-world-model",
+    "category": "whitepapers",
+    "date": "2026-12-16",
+    "lang": "both",
+    "filename": "2026-12-16-s2-jepa-world-model.md",
+    "titleCn": "《超越视觉孤岛：S2-JEPA——基于十四维空间张量与具境智能的联合嵌入世界预测模型》中英双语研究论文（V1.0）",
+    "titleEn": "Beyond the Ego-Visual Island: S2-JEPA 14D Spatial Tensor & Em-situ Joint-Embedding World Model Bilingual Research Monograph (V1.0)",
+    "externalUrl": "https://www.robot0.com",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/card3_psadl_tdog_duality.png",
+    "markdown": "# 《超越视觉孤岛：S2-JEPA——基于十四维空间张量与具境智能的联合嵌入世界预测模型》\n\n> **发布日期**：2026-12-16 ｜ **联合署名**：桃花源世界模型研究员 & 机器人零号 ([www.robot0.com](https://www.robot0.com)) ｜ **在线阅读**：[/S2-JEPA](/S2-JEPA)\n\n![S2-JEPA 数学形式化：P-SADL 物理守恒损失与 JEPA×TDOG 对偶定理](/S2-JEPA/card3_psadl_tdog_duality.png)\n\n论文系统诊断了纯视觉 JEPA 的三重本征退化，并正式提出 **P-SADL（物理守恒正则化防坍缩损失）**、**JEPA 表征剔除与 TDOG 触觉视界物理剔除对偶原理**、**同构 SSSU 微扰锚定的 S2-RSI 三环递归自进化机制** 以及三大可证伪理论猜想与五大跨学科赛道指南。\n\n- 📥 [下载中文学术论文 PDF](/S2-JEPA/S2-JEPA_Paper_v1.0_CN.pdf) ｜ [Download English Preprint PDF](/S2-JEPA/S2-JEPA_Paper_v1.0_EN.pdf) ｜ [手机竖屏双语版 PDF](/S2-JEPA/S2-JEPA_Mobile_v1.0_CN_EN.pdf)"
+  },
+  {
+    "id": "mat-20261217-s2-pam-v1-code-cards",
+    "category": "materials",
+    "date": "2026-12-17",
+    "lang": "both",
+    "filename": "2026-12-17-s2-pam-v1-code-bundle.md",
+    "titleCn": "S2-PAM-Core v1.0 物理 AI 开源底座代码（s2_jepa_physical_ai_v1.py）与 4 幅全尺度架构图谱包（单核 CPU 离线 0.7547ms 实测）",
+    "titleEn": "S2-PAM-Core v1.0 Open-Source Physical AI Prototype (s2_jepa_physical_ai_v1.py) & 4 HD Architecture Diagrams (0.7547ms Offline CPU Verified)",
+    "externalUrl": "https://github.com/SpaceSQ/Taohuayuan-Origin-Protocol",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/v1_card4_s2rb_multiverse.png",
+    "markdown": "# S2-PAM-Core v1.0 物理 AI 开源底座原型与高清架构图谱包\n\n> **发布日期**：2026-12-17 ｜ **许可证**：Apache-2.0 / S2-CLA ｜ **适用环境**：Python 3.9+ 标准库零云依赖直接运行\n\n![S2-PAM v1.0 离线微宇宙与 S2RB v3.0 彩虹桥架构图谱](/S2-JEPA/v1_card4_s2rb_multiverse.png)\n\n### 开放下载清单\n- 🐍 **S2-PAM-Core v1.0 完整可运行源码**：[/S2-JEPA/s2_jepa_physical_ai_v1.py](/S2-JEPA/s2_jepa_physical_ai_v1.py)（含 `X-SSS(k=-9..+6)`、`S2-HAL` 去幻觉、隔墙九宫格反演、`+5s/+10s/+15s` TDOG 空间生物推演与 `S2RB` 桥接基准测试）。\n- 🖼️ **4 幅 1600×900 高清架构图卡**：[图1 PAM对标LLM](/S2-JEPA/v1_card1_pam_vs_llm.png) · [图2 X-SSS全尺度晶格](/S2-JEPA/v1_card2_xsss_scale_invariance.png) · [图3 S2-HAL与5秒TDOG推演](/S2-JEPA/v1_card3_hal_5s_tdog_rollout.png) · [图4 S2RB平行宇宙汇聚](/S2-JEPA/v1_card4_s2rb_multiverse.png)\n- 📜 **V1.0 双语 LaTeX 源码**：[中文 .tex](/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_CN.tex) · [英文 .tex](/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_EN.tex)"
+  },
+  {
+    "id": "mat-20261216-s2-jepa-psadl-code-latex",
+    "category": "materials",
+    "date": "2026-12-16",
+    "lang": "both",
+    "filename": "2026-12-16-s2-jepa-psadl-suite.md",
+    "titleCn": "S2-JEPA P-SADL 物理守恒损失与 22 位 S2-DID 全同物体正交消歧参考实现（s2_jepa_psadl.py）及先导论文双语 LaTeX 源码包",
+    "titleEn": "S2-JEPA P-SADL Conservation Loss & 22-Char S2-DID Identical-Object Disambiguation Reference Code (s2_jepa_psadl.py) + Bilingual LaTeX Sources",
+    "externalUrl": "https://github.com/SpaceSQ/Taohuayuan-Origin-Protocol",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/card4_paradigm_conjectures.png",
+    "markdown": "# S2-JEPA P-SADL 物理守恒损失与 S2-DID 全同物体消歧代码包\n\n> **发布日期**：2026-12-16 ｜ **环境兼容**：PyTorch 神经网络训练模式 & Python 标准库确定性验证双模\n\n![S2-JEPA 架构栈全景与三大可证伪理论猜想](/S2-JEPA/card4_paradigm_conjectures.png)\n\n### 开放下载清单\n- 🐍 **P-SADL 与 S2-DID 参考实现**：[/S2-JEPA/s2_jepa_psadl.py](/S2-JEPA/s2_jepa_psadl.py)（含 `SSSU14DEncoder`、`SpaceSQGraphPredictor`、`EmSituINTACTPolicy`、`14×14` 跨要素热力学耦合矩阵及 `K=5` 全同白杯遮挡消歧基准）。\n- 📜 **先导论文双语 LaTeX 源码**：[中文 .tex](/S2-JEPA/S2-JEPA_Paper_v1.0_CN.tex) · [英文 .tex](/S2-JEPA/S2-JEPA_Paper_v1.0_EN.tex)"
+  },
+  // === DEC_2026_S2_JEPA_END ===
   // ======================== 1. 📰 桃花源新闻 (news) ========================
   {
     id: 'news-20261130-taocross-cn',

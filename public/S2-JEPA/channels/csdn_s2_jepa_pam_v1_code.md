@@ -44,7 +44,7 @@ Core Architectural Pillars Implemented:
        dOmega boundary handoff, CRDT causal operator merge, and 3ms L0 Red-Anchor recall.
 
 Authors: Miles Xiang & Taohuayuan World Model / RobotZero Open Research Team
-Portals: https://taohuayuan.world  |  https://robotzero.com  |  https://space2.world
+Portals: https://taohuayuan.world  |  https://www.robot0.com  |  https://space2.world
 Related Repos:
   - https://github.com/SpaceSQ/Taohuayuan-Origin-Protocol
   - https://github.com/SpaceSQ/s2-swm-bigbang-engine
@@ -558,6 +558,6 @@ if __name__ == "__main__":
 ```
 
 ## 四、 白皮书与生态仓库矩阵
-- **官方门户与白皮书 PDF 下载**：https://taohuayuan.world  |  https://robotzero.com
+- **官方门户与白皮书 PDF 下载**：https://taohuayuan.world  |  https://www.robot0.com
 - **S2RB 彩虹桥超级连接器**：https://s2rb.space2.world
 - **GitHub 开源矩阵**：https://github.com/SpaceSQ/Taohuayuan-Origin-Protocol · https://github.com/SpaceSQ/s2-swm-bigbang-engine · https://github.com/SpaceSQ/s2-swm

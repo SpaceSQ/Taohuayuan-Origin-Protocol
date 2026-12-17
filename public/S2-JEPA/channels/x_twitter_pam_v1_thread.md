@@ -31,6 +31,6 @@ When connected via S2RB v3.0 (s2rb.space2.world), cells & virtual game worlds (U
 ## Tweet 7/7 (Links to Whitepaper PDFs & Runnable Python Code)
 7/7 Download the bilingual V1.0 Genesis Whitepaper (A4 & Mobile PDFs) and run s2_jepa_physical_ai_v1.py offline right now:
 🌐 https://taohuayuan.world (Route: /S2-JEPA)
-🤖 https://robotzero.com (Route: /S2-JEPA)
+🤖 https://www.robot0.com (Route: /S2-JEPA)
 🌈 https://s2rb.space2.world
 💻 https://github.com/SpaceSQ/Taohuayuan-Origin-Protocol

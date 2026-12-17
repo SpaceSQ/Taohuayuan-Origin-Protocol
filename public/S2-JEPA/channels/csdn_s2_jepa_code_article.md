@@ -326,5 +326,5 @@ Identical Objects (K=5):
 ## 五、 开源地址与后续路线
 
 - **论文交互门户与 PDF 下载**：https://taohuayuan.world
-- **零号机器人研究合作入口**：https://robotzero.com
+- **零号机器人研究合作入口**：https://www.robot0.com
 - **GitHub 开源协议主仓**：https://github.com/SpaceSQ/Taohuayuan-Origin-Protocol

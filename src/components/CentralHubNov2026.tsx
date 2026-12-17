@@ -12,14 +12,15 @@ type HubCategory = CentralHubEntry["category"];
 const COLUMNS: {
   category: HubCategory;
   title: string;
+  titleEn: string;
   accent: string;
   legacyKey: "news" | "release" | "whitepaper" | "resource";
   legacyBase: string;
 }[] = [
-  { category: "news", title: "📺 桃花源新闻", accent: "var(--neon-cyan)", legacyKey: "news", legacyBase: "/news" },
-  { category: "releases", title: "🚀 版本发布", accent: "var(--neon-peach)", legacyKey: "release", legacyBase: "/release" },
-  { category: "whitepapers", title: "📜 白皮书与公约", accent: "#ffbd2e", legacyKey: "whitepaper", legacyBase: "/whitepaper" },
-  { category: "materials", title: "💾 资料与模型", accent: "#27c93f", legacyKey: "resource", legacyBase: "/resource" },
+  { category: "news", title: "📺 桃花源新闻", titleEn: "📺 Taohuayuan News", accent: "var(--neon-cyan)", legacyKey: "news", legacyBase: "/news" },
+  { category: "releases", title: "🚀 版本发布", titleEn: "🚀 Releases", accent: "var(--neon-peach)", legacyKey: "release", legacyBase: "/release" },
+  { category: "whitepapers", title: "📜 白皮书与公约", titleEn: "📜 Whitepapers & Covenants", accent: "#ffbd2e", legacyKey: "whitepaper", legacyBase: "/whitepaper" },
+  { category: "materials", title: "💾 资料与模型", titleEn: "💾 Models & Materials", accent: "#27c93f", legacyKey: "resource", legacyBase: "/resource" },
 ];
 
 function renderInline(text: string, keyBase: string): React.ReactNode[] {
@@ -170,6 +171,8 @@ function parseMarkdown(markdown: string): MdBlock[] {
 
 function sourceLabel(url: string, lang: "cn" | "en") {
   if (url.includes("qianjia.com")) return lang === "cn" ? "阅读千家网原文" : "Read on Qianjia";
+  if (url.includes("robot0.com")) return lang === "cn" ? "访问机器人零号官网 (robot0.com)" : "Open on RobotZero (robot0.com)";
+  if (url.includes("github.com")) return lang === "cn" ? "访问 GitHub 开源仓库" : "View on GitHub";
   return lang === "cn" ? "打开外部原文" : "Open external source";
 }
 
@@ -205,7 +208,7 @@ export default function CentralHubNov2026({
           const legacy = newsData[column.legacyKey] ?? [];
           return (
             <div key={column.category} className="card" style={{ padding: "20px", background: "rgba(255,255,255,0.02)" }}>
-              <h3 style={{ color: column.accent, borderBottom: "1px solid #333", paddingBottom: "10px", fontSize: "1.2rem", margin: 0 }}>{column.title}</h3>
+              <h3 style={{ color: column.accent, borderBottom: "1px solid #333", paddingBottom: "10px", fontSize: "1.2rem", margin: 0 }}>{lang === "en" ? column.titleEn : column.title}</h3>
               <ul style={{ listStyle: "none", marginTop: "15px" }}>
                 {pinned.map((entry) => (
                   <li key={entry.id} style={{ marginBottom: "12px", fontSize: "0.9rem", lineHeight: 1.4 }}>

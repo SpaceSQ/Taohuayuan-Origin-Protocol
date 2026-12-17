@@ -42,11 +42,11 @@ Em-situ AI lifts System-2 (LLM + L0 Silicon Three Laws) & System-1 (SpaceSQ Grap
 ## Tweet 8/8 (Open Paper, PDF & Reference Code Links)
 8/8 Full Bilingual Research Paper (A4 & Mobile PDFs, LaTeX source) + runnable PyTorch/Python P-SADL & S2-DID reference code are live now:
 🌐 Portal: https://taohuayuan.world (Route: /S2-JEPA)
-🤖 Lab: https://robotzero.com (Route: /S2-JEPA)
+🤖 Lab: https://www.robot0.com (Route: /S2-JEPA)
 💻 GitHub: https://github.com/SpaceSQ/Taohuayuan-Origin-Protocol
 
 ---
 ## 中文同步推文版（配同组 4 张高清图卡）
 为什么解决了统计坍缩（SADL）和毫秒级免搜索映射（INTACT），纯视觉 JEPA 在多步任务（16.7%）与多相同物体（0%）上依然受阻？
 桃花源世界模型联合零号机器人（RobotZero）正式发布《超越视觉孤岛：S2-JEPA》中英双语长文、PDF 与 P-SADL 参考代码：以 9.6m³ SSSU 空间原子、14维全息场张量、UWB+77GHz 盲感知+22位 S2-DID 世界线锚定及具境三级空间大脑，开辟非视觉世界预测模型新赛道！
-🔗 https://taohuayuan.world  |  https://robotzero.com
+🔗 https://taohuayuan.world  |  https://www.robot0.com

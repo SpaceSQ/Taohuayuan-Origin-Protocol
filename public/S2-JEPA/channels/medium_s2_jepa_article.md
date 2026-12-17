@@ -50,4 +50,4 @@ To invite rigorous testing across the global ML and robotics community, our full
 
 This opens five immediate cross-disciplinary tracks: **(1) Zero-Camera Healthcare & Smart Habitats** (ROBOTZERO & Schnauzer data flywheel), **(2) Ambient Exocortex for Zero-SLAM Humanoids**, **(3) Roadside Em-situ V2X Autonomous Driving**, **(4) Non-Visual Field JEPA for Cleanrooms, Batteries & Chemical Plants**, and **(5) Billion-Step Cross-Engine Sim-to-SSSU Pretraining for Extreme/Martian Habitats (EE-SSS)**.
 
-Read the full bilingual paper (PDF / LaTeX) and run the open-source PyTorch/Python reference verification (`s2_jepa_psadl.py`) at **https://taohuayuan.world** and **https://robotzero.com** (GitHub: **https://github.com/SpaceSQ/Taohuayuan-Origin-Protocol**).
+Read the full bilingual paper (PDF / LaTeX) and run the open-source PyTorch/Python reference verification (`s2_jepa_psadl.py`) at **https://taohuayuan.world** and **https://www.robot0.com** (GitHub: **https://github.com/SpaceSQ/Taohuayuan-Origin-Protocol**).
