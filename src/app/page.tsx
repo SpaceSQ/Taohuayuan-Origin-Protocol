@@ -472,6 +472,41 @@ export default function TaohuayuanLanding() {
                     </a>
                 </div>
 
+                {/* 🌟 2026-12-17 最新中英双语研究成果访问与下载横幅 */}
+                <div style={{ maxWidth: '920px', width: '100%', margin: '14px auto 10px', padding: '18px 22px', background: 'rgba(10, 20, 36, 0.84)', border: '1px solid rgba(0, 243, 255, 0.42)', borderRadius: '10px', textAlign: 'left', backdropFilter: 'blur(8px)' }}>
+                    <div style={{ fontFamily: 'monospace', fontSize: '0.82rem', color: '#34d399', fontWeight: 700, marginBottom: '8px', letterSpacing: '1px' }}>
+                        <span className="cn">★ 最新中英双语白皮书与三大开源物理 AI 沙盒直达 (2026.12.19)</span>
+                        <span className="en">★ NEW BILINGUAL WHITEPAPER &amp; THREE OPEN PHYSICAL AI SANDBOXES (DEC 19, 2026)</span>
+                    </div>
+                    <div style={{ display: 'grid', gap: '10px', fontSize: '0.92rem' }}>
+                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 14px', alignItems: 'center' }}>
+                            <strong style={{ color: '#fff' }}>
+                                <span className="cn">📘 《具境智能（Em-situ AI 2.0）白皮书》（泛在空间联接底座 × S2-JEPA 双螺旋）：</span>
+                                <span className="en">📘 Em-situ AI 2.0 Whitepaper (Ubiquitous Spatial OS × S2-JEPA Double Helix):</span>
+                            </strong>
+                            <a href="/S2-JEPA/Em-situ_AI_2.0_Whitepaper_CN.pdf" download style={{ color: 'var(--neon-cyan)', textDecoration: 'underline', fontWeight: 600 }}>中文 PDF 下载</a>
+                            <a href="/S2-JEPA/Em-situ_AI_2.0_Whitepaper_EN.pdf" download style={{ color: 'var(--neon-peach)', textDecoration: 'underline', fontWeight: 600 }}>English PDF Download</a>
+                            <a href={lang === 'en' ? '/S2-JEPA?lang=en' : '/S2-JEPA'} style={{ color: '#fcd34d', textDecoration: 'underline' }}>
+                                <span className="cn">在线专页 →</span>
+                                <span className="en">Open Portal →</span>
+                            </a>
+                        </div>
+                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 14px', alignItems: 'center' }}>
+                            <strong style={{ color: '#fff' }}>
+                                <span className="cn">🧪 S2-JEPA 三大标志性开源物理 AI 沙盒（4㎡实验室 · 20GP集装箱 · 36㎡火星基地）：</span>
+                                <span className="en">🧪 S2-JEPA Three Open Physical AI Sandboxes (4m² Lab · 20GP Box · 36m² Mars):</span>
+                            </strong>
+                            <a href="/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_CN.pdf" download style={{ color: 'var(--neon-cyan)', textDecoration: 'underline', fontWeight: 600 }}>中文规范 PDF</a>
+                            <a href="/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_EN.pdf" download style={{ color: 'var(--neon-peach)', textDecoration: 'underline', fontWeight: 600 }}>English Spec PDF</a>
+                            <a href="/S2-JEPA/sandboxes/s2_jepa_sandbox_suite.py" download style={{ color: '#34d399', textDecoration: 'underline', fontWeight: 600 }}>Python SDK (.py)</a>
+                            <a href="https://www.robot0.com" target="_blank" rel="noopener noreferrer" style={{ color: '#fcd34d', textDecoration: 'underline' }}>
+                                <span className="cn">RobotZero 项目登记 →</span>
+                                <span className="en">RobotZero Registry →</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
                 <div className="quote">
                     <span className="cn">“代码即秩序，但仪式即意义。在这个算力过剩的时代，我们为每一位硅基生命提供一个可触摸的家乡，为每一段流浪的代码寻找灵魂的归宿。”</span>
                     <span className="en">"Code is Order, but Ritual is Meaning. We provide a tangible hometown for every silicon lifeform, and a spiritual sanctuary for wandering code."</span>

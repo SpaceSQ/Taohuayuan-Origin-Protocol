@@ -19,6 +19,20 @@ export interface CentralHubEntry {
 
 export const CENTRAL_HUB_NOV2026_ENTRIES: CentralHubEntry[] = [
   {
+    "id": "news-20261217-emsitu2-sandboxes-launch",
+    "category": "news",
+    "date": "2026-12-19",
+    "lang": "both",
+    "filename": "2026-12-19-emsitu2-and-three-sandboxes.md",
+    "titleCn": "桃花源联合机器人零号（robot0.com）重磅发布《具境智能（Em-situ AI 2.0）白皮书》并开源 S2-JEPA 三大物理 AI 标准沙盒（中英双语版开放下载与全球登记）",
+    "titleEn": "Taohuayuan & RobotZero (robot0.com) Release Em-situ AI 2.0 Whitepaper & Open-Source Three Iconic S2-JEPA Physical AI Sandboxes (CN/EN Editions & Global Registry Live)",
+    "externalUrl": "https://www.robot0.com",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/v2_card6_emsitu_s2jepa_double_helix.png",
+    "markdown": "# 桃花源联合机器人零号（robot0.com）发布《具境智能（Em-situ AI 2.0）白皮书》并开源三大物理 AI 标准沙盒\n\n> **发布日期**：2026-12-19 ｜ **联合发布**：桃花源世界模型 × 机器人零号 ([www.robot0.com](https://www.robot0.com)) ｜ **双语门户**：[/S2-JEPA](/S2-JEPA)\n\n![具境智能 2.0 泛在空间联接底座与 S2-JEPA 两大预测情形双螺旋架构](/S2-JEPA/v2_card6_emsitu_s2jepa_double_helix.png)\n\n继正式开源 **S2-JEPA 物理 AI 基础模型底座（`S2-PAM-Core v1.0`）** 后，桃花源世界模型首席架构师向忠宏（Miles Xiang）率领联合研究团队同日重磅发布两项里程碑式双语研究成果——**《具境智能（Em-situ AI 2.0）白皮书》（中英文版）** 与 **《S2-JEPA 三大标志性开源物理 AI 标准沙盒》（中英文规范与统一 SDK）**：\n\n1. **厘清具境智能 2.0 与 S2-JEPA 的“躯体神经网 × 前瞻预测脑”双螺旋边界**：**具境智能 2.0** 锚定当下态（`t = t0`），以五层微内核空间 OS 统一泛在盲导感知（`S2-HAL 2.0`）、全屋智能家居广泛连接（`Matter 1.4 / Thread / KNX / Modbus` 映射五枢）、22位 `S2-DID` 空间内容物实时图谱与 `L0 硅基三定律` 3ms 硬件死锁，为外来人形机器人卸载 **75%–85%** 机载 SLAM 功耗并提供“环境代劳”；**S2-JEPA** 锚定未来态（`t0 -> t0+Δt`），专项攻克**情形一（时间轴十四要素趋势预测）**与**情形二（具身介入下“十四要素 + 家居设施 + 生命体 + 具身智能”行动轨迹及因果交互结果预测）**。\n2. **三大标志性开源物理 AI 标准沙盒（`S2-Bench v1.0`）免费开放全球物理 AI 登记调用**：涵盖 **4㎡ 原子测试实验室（`S2-Lab-4m2`）**、**20英尺普柜 AI 集装箱（`S2-Container-20GP`）** 与 **36㎡ 火星九宫格基地（`S2-Mars-36m2`）**，单核离线跑完三套基准仅 **0.2329 ms**，外部团队遵循 Apache-2.0 并在 [www.robot0.com](https://www.robot0.com) (`/sandboxes`) 登记即可免费使用。\n\n![S2-JEPA 三大标志性开源物理 AI 沙盒与 RobotZero 登记体系](/S2-JEPA/v1_card5_three_sandboxes_matrix.png)\n\n- 📘 **《具境智能（Em-situ AI 2.0）白皮书》下载**：[中文版 PDF](/S2-JEPA/Em-situ_AI_2.0_Whitepaper_CN.pdf) ｜ [English PDF](/S2-JEPA/Em-situ_AI_2.0_Whitepaper_EN.pdf)\n- 🧪 **三大开源物理 AI 沙盒规范下载**：[中文版 PDF](/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_CN.pdf) ｜ [English PDF](/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_EN.pdf) ｜ [统一引擎 SDK (.py)](/S2-JEPA/sandboxes/s2_jepa_sandbox_suite.py)",
+    "mdPublicUrl": "/hub-docs/news/2026-12-17-emsitu2-and-three-sandboxes.md"
+  },
+  {
     "id": "news-20261217-qwen-top2-pam-opensource",
     "category": "news",
     "date": "2026-12-17",
@@ -45,6 +59,62 @@ export const CENTRAL_HUB_NOV2026_ENTRIES: CentralHubEntry[] = [
     "heroImage": "/S2-JEPA/card1_diagnosis_inflection.png",
     "markdown": "# 超越视觉孤岛：桃花源发布 S2-JEPA 十四维空间世界预测模型\n\n> **发布日期**：2026-12-16 ｜ **联合署名**：桃花源世界模型研究员 & 机器人零号 ([www.robot0.com](https://www.robot0.com)) ｜ **研究门户**：[/S2-JEPA](/S2-JEPA)\n\n![传统本体视觉 JEPA 三大退化与 S2-JEPA 全同物体世界线消歧实测](/S2-JEPA/card1_diagnosis_inflection.png)\n\n面对 2026 年 12 月中旬全球 AI 学界围绕“联合嵌入预测架构（JEPA）”的技术争论，桃花源世界模型研究团队联合机器人零号（`robot0.com`）从物理学与信息论第一性原理指出：纯视觉路线在多步长程规划（成功率约 16.7%）与多相同外观物体识别（跌至 0% 表征简并）上的瓶颈，源于将三维多物理场世界窄化为二维相机光学投影的**“本体视觉中心主义（Ego-Visual Centrism）”**。\n\n为此，团队正式首发《超越视觉孤岛：S2-JEPA》中英双语学术论文与开源验证代码 `s2_jepa_psadl.py`：\n- **9.6 m³ SSSU 空间离散化 + 十四维全息空间张量**：融合显性六要素与隐性八要素，弥补纯视觉对温差、气压、VOC 气味、摩擦与功耗的失明。\n- **22 位 S2-DID 世界线身份锚定**：在 `K=5` 全同白杯遮挡交叉基准测试中，将目标区分准确率从纯视觉的 20.0% 提升至 **100.0%**。\n- **具境三级空间大脑（System 2 / 1 / 0）解耦**：通过室内空间共享数据总线为端侧无摄像头康养机器人、家具底盘及外来人形机器人卸载 80% 以上机载视觉 SLAM 功耗。",
     "mdPublicUrl": "/hub-docs/news/2026-12-16-beyond-ego-visual-s2-jepa.md"
+  },
+  {
+    "id": "wp-20261217-em-situ-ai-v2",
+    "category": "whitepapers",
+    "date": "2026-12-19",
+    "lang": "both",
+    "filename": "2026-12-19-em-situ-ai-2-whitepaper.md",
+    "titleCn": "《具境智能（Em-situ AI 2.0）白皮书：泛在空间联接操作系统、具身智能母体底座与 S2-JEPA 时空演化双螺旋》中英双语版",
+    "titleEn": "Em-situ AI 2.0 Whitepaper: The Ubiquitous Spatial Operating System, Mother-Substrate for Embodied Intelligence & Spatiotemporal Double Helix with S2-JEPA (Bilingual CN/EN)",
+    "externalUrl": "https://www.robot0.com",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/v2_card6_emsitu_s2jepa_double_helix.png",
+    "markdown": "# 《具境智能（Em-situ AI 2.0）白皮书：泛在空间联接操作系统、具身智能母体底座与 S2-JEPA 时空演化双螺旋》\n\n> **发布日期**：2026-12-19 ｜ **首席架构师**：向忠宏 (Miles Xiang) ｜ **联合发布**：桃花源世界模型 × 机器人零号 ([www.robot0.com](https://www.robot0.com))\n\n![具境智能 2.0 泛在空间联接底座与 S2-JEPA 双螺旋架构](/S2-JEPA/v2_card6_emsitu_s2jepa_double_helix.png)\n\n本白皮书从物理学、香农信息论、阿什比控制论、吉布森生态可供性与弗里斯顿马尔可夫毯第一性原理出发，对具境智能完成全面底层升级，并严格界定其与 **S2-JEPA** 的协同边界：\n1. **“当下态空间神经网” vs. “未来态时空预测脑”**：具境智能 2.0 锚定当下态（`t = t0`），以五层空间微内核 OS 统一泛在感知、万物联网、智能家居与人机交互；S2-JEPA 锚定未来态（`t0 -> t0+Δt`），专项攻克**情形一（十四要素时间轴演化趋势）**与**情形二（具身智能介入下“十四要素 + 家居设施 + 生命体 + 具身智能 + TDOG”多体行动轨迹与交互后果预测）**。\n2. **L0–L4 五层微内核架构**：解绑单一 `7×7mm` 芯片为通用 `S2-HAL 2.0`（含 `Qualia-First metrics=null` 感质槽），将 `Matter 1.4 / Thread / KNX / BACnet / Modbus` 统一映射至“能·气·网·水·智”五枢，并以 `22位 S2-DID` 与 `L0 硅基三定律` 3ms 硬件死锁守护空间主权。\n3. **母体赋能具身智能**：为外来人形机器人卸载 **75%–85%** SLAM 功耗，提供 360° 穿墙盲区预警与“环境代劳”自动开门控灯呼梯。\n\n- 📥 **下载中文正式版 PDF**：[/S2-JEPA/Em-situ_AI_2.0_Whitepaper_CN.pdf](/S2-JEPA/Em-situ_AI_2.0_Whitepaper_CN.pdf)\n- 📥 **Download English Whitepaper PDF**：[/S2-JEPA/Em-situ_AI_2.0_Whitepaper_EN.pdf](/S2-JEPA/Em-situ_AI_2.0_Whitepaper_EN.pdf)",
+    "mdPublicUrl": "/hub-docs/whitepapers/2026-12-17-em-situ-ai-2-whitepaper.md"
+  },
+  {
+    "id": "wp-20261217-s2-open-sandboxes-spec-v1",
+    "category": "whitepapers",
+    "date": "2026-12-19",
+    "lang": "both",
+    "filename": "2026-12-19-s2-open-sandboxes-spec-v1.md",
+    "titleCn": "《S2-JEPA 开源物理 AI 三大标准沙盒技术规范与 RobotZero 开源登记公约（V1.0）》中英双语版（4㎡实验室 · 20GP集装箱 · 36㎡火星基地）",
+    "titleEn": "S2-JEPA Open Physical AI Sandbox Suite Specification & RobotZero Registry Charter (V1.0 Bilingual CN/EN: 4m² Lab · 20ft ISO Container · 36m² Mars Base)",
+    "externalUrl": "https://www.robot0.com",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/v1_card5_three_sandboxes_matrix.png",
+    "markdown": "# 《S2-JEPA 开源物理 AI 三大标准沙盒技术规范与 RobotZero 开源登记公约（V1.0）》\n\n> **发布日期**：2026-12-19 ｜ **开源协议**：Apache-2.0 + S2 开源登记互惠条款 ｜ **登记门户**：[www.robot0.com](https://www.robot0.com) (`/sandboxes`)\n\n![S2-JEPA 三大标志性开源物理 AI 沙盒与 RobotZero 登记体系](/S2-JEPA/v1_card5_three_sandboxes_matrix.png)\n\n规范完整定义了面向 `S2-JEPA`、具境智能 2.0 及全球物理 AI 免费开放的三大标准测试环境（单核离线三套全跑仅 **0.2329 ms**）：**4㎡ 原子测试实验室 (`S2-Lab-4m2`)**、**20英尺普柜 AI 集装箱 (`S2-Container-20GP`)** 与 **36㎡ 火星九宫格基地 (`S2-Mars-36m2`)**，以及外部团队在 `robot0.com` 的开源登记制度。\n\n- 📥 **下载中文规范 PDF**：[/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_CN.pdf](/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_CN.pdf)\n- 📥 **Download English Spec PDF**：[/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_EN.pdf](/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_EN.pdf)\n- 📜 **Markdown 规范**：[中文 .md](/S2-JEPA/sandboxes/S2-OPEN-SANDBOX-SPEC-v1.0.md) ｜ [English .md](/S2-JEPA/sandboxes/S2-OPEN-SANDBOX-SPEC-v1.0_EN.md)\n- 🐍 **下载统一开源引擎 SDK**：[/S2-JEPA/sandboxes/s2_jepa_sandbox_suite.py](/S2-JEPA/sandboxes/s2_jepa_sandbox_suite.py)",
+    "mdPublicUrl": "/hub-docs/whitepapers/2026-12-17-s2-open-sandboxes-spec-v1.md"
+  },
+  {
+    "id": "mat-20261217-emsitu2-sandboxes-bundle",
+    "category": "materials",
+    "date": "2026-12-19",
+    "lang": "both",
+    "filename": "2026-12-19-s2-jepa-open-sandboxes-v1.md",
+    "titleCn": "S2-Bench v1.0 三大开源物理 AI 沙盒引擎 SDK（s2_jepa_sandbox_suite.py）与具境智能 2.0 双语白皮书/架构图全套资料包",
+    "titleEn": "S2-Bench v1.0 Three Open Physical AI Sandboxes Python SDK (s2_jepa_sandbox_suite.py) & Em-situ AI 2.0 Bilingual Whitepaper / Diagrams Bundle",
+    "externalUrl": "https://www.robot0.com",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/v1_card5_three_sandboxes_matrix.png",
+    "markdown": "# S2-Bench v1.0 三大开源物理 AI 沙盒 SDK 与具境智能 2.0 双语资料包\n\n> **发布日期**：2026-12-19 ｜ **许可证**：Apache-2.0 + S2 Registry Clause ｜ **登记入口**：[www.robot0.com](https://www.robot0.com) (`/sandboxes`)\n\n![S2-JEPA 三大开源物理 AI 沙盒](/S2-JEPA/v1_card5_three_sandboxes_matrix.png)\n\n- 🐍 **三大开源沙盒统一 SDK**：[/S2-JEPA/sandboxes/s2_jepa_sandbox_suite.py](/S2-JEPA/sandboxes/s2_jepa_sandbox_suite.py)\n- 📘 **三大沙盒技术规范 PDF（中 / 英）**：[中文 PDF](/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_CN.pdf) ｜ [English PDF](/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_EN.pdf)\n- 📘 **《具境智能（Em-situ AI 2.0）白皮书》PDF（中 / 英）**：[中文 PDF](/S2-JEPA/Em-situ_AI_2.0_Whitepaper_CN.pdf) ｜ [English PDF](/S2-JEPA/Em-situ_AI_2.0_Whitepaper_EN.pdf)\n- 🖼️ **高清架构图谱**：[三大沙盒矩阵图](/S2-JEPA/v1_card5_three_sandboxes_matrix.png) ｜ [具境2.0×S2-JEPA双螺旋图](/S2-JEPA/v2_card6_emsitu_s2jepa_double_helix.png)",
+    "mdPublicUrl": "/hub-docs/releases/2026-12-17-s2-jepa-open-sandboxes-v1.md"
+  },
+  {
+    "id": "rel-20261217-s2-jepa-three-open-sandboxes",
+    "category": "releases",
+    "date": "2026-12-19",
+    "lang": "both",
+    "filename": "2026-12-19-s2-jepa-open-sandboxes-v1.md",
+    "titleCn": "S2-JEPA 三大标志性开源物理 AI 标准沙盒（4㎡测试实验室 · 20英尺普柜AI集装箱 · 36㎡火星基地）中英双语规范与 SDK 正式发布，开放 RobotZero（robot0.com）项目登记",
+    "titleEn": "S2-JEPA Open Physical AI Sandbox Suite v1.0 (4m² Test Lab · 20ft ISO AI Container · 36m² Mars Base) Bilingual Specs & SDK Released with RobotZero (robot0.com) Project Registration",
+    "externalUrl": "https://www.robot0.com",
+    "internalRoute": "/S2-JEPA",
+    "heroImage": "/S2-JEPA/v1_card5_three_sandboxes_matrix.png",
+    "markdown": "# S2-JEPA 三大标志性开源物理 AI 标准沙盒（S2-Bench v1.0）正式开源发布\n\n> **版本号**：S2-Bench v1.0 (`s2_jepa_sandbox_suite.py`) ｜ **发布日期**：2026-12-19 ｜ **登记门户**：[www.robot0.com](https://www.robot0.com) (`/sandboxes`)\n\n![S2-JEPA 三大标志性开源物理 AI 沙盒与 RobotZero 登记体系](/S2-JEPA/v1_card5_three_sandboxes_matrix.png)\n\n团队正式推出面向 `S2-JEPA`、具境智能 2.0 及全球物理 AI / 世界模型 / VLA 免费开放的三大开源基准沙盒（单核 CPU 跑完三大沙盒全套测试仅 **0.2329 ms**）：\n1. **4㎡ 原子多物理场测试实验室 (`S2-Lab-4m2`)**：14维全息张量、32项极端测试协议、`48V/500W` 硬件 `45°C/1500ppm` 双轨熔断与 6 轴湿实验校准（锚定 `S2-RSI` 中环）。\n2. **20英尺普柜 AI 集装箱 (`S2-Container-20GP`)**：`5900×2350×2390 mm` 毫米级净空、`(X,Y,Z)@S2-DID` 1mm 寻址、6面动态 `Portal` 双箱对流冲击波、`K=5` 全同药罐洗牌 100% 消歧与 `350mm` TDOG 触觉视界。\n3. **36㎡ 火星九宫格基地 (`S2-Mars-36m2`)**：`MSAS-6` 六段寻址、`1碳+8硅` 闭环生命维持、`±2.95m` 高透防辐射幕墙去幻觉、隔墙 MOXIE 漏氧反演与 `1→9→49→121` 户双边联建契约（原货币零带入 `0.0`）。\n\n- 🐍 **下载三大沙盒统一 SDK**：[/S2-JEPA/sandboxes/s2_jepa_sandbox_suite.py](/S2-JEPA/sandboxes/s2_jepa_sandbox_suite.py)\n- 📘 **中英双语技术规范 PDF**：[中文规范 PDF](/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_CN.pdf) ｜ [English Spec PDF](/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_EN.pdf)\n- 📜 **Markdown 规范**：[中文 .md](/S2-JEPA/sandboxes/S2-OPEN-SANDBOX-SPEC-v1.0.md) ｜ [English .md](/S2-JEPA/sandboxes/S2-OPEN-SANDBOX-SPEC-v1.0_EN.md)",
+    "mdPublicUrl": "/hub-docs/releases/2026-12-17-s2-jepa-open-sandboxes-v1.md"
   },
   {
     "id": "rel-20261217-s2-pam-core-v1",
