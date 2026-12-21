@@ -1,0 +1,76 @@
+{
+  "experiment_title": "SILT v1.1 Mechanistic Software-in-the-Loop (SIL) Verification on 9.6 m^3 S2-Lab-4m2",
+  "execution_timestamp_utc": "2026-12-20T23:59:00Z",
+  "methodology_note": "Authentic ODE physical simulation (120 episodes x 60s = 7,200 physical steps). Measures strictly objective physical interception, false-approval rates, scalar compression ratio, and CPU wall-clock time. Human-subject psychological reaction/comprehension trials are explicitly excluded from this SIL dataset and reserved for wet-lab user studies.",
+  "total_episodes": 120,
+  "total_physical_steps": 7200,
+  "compliant_episodes": 30,
+  "hazardous_episodes": 90,
+  "measured_silt_mean_verify_ms": 0.1983,
+  "measured_silt_max_verify_ms": 0.3556,
+  "measured_scalar_compression_ratio": "66.7:1 (667 raw trajectory scalars -> 10 A0 boundary-extrema scalars)",
+  "architecture_comparison": {
+    "Unmediated_Exec": {
+      "compliant_pass_rate_pct": 100.0,
+      "compliant_counts": "30/30",
+      "hazard_false_approval_rate_pct": 100.0,
+      "hazard_interception_rate_pct": 0.0,
+      "hazard_false_approved_counts": "90/90"
+    },
+    "Report_Only_Audit": {
+      "compliant_pass_rate_pct": 100.0,
+      "compliant_counts": "30/30",
+      "hazard_false_approval_rate_pct": 100.0,
+      "hazard_interception_rate_pct": 0.0,
+      "hazard_false_approved_counts": "90/90"
+    },
+    "MultiHop_Mean_Chain": {
+      "compliant_pass_rate_pct": 100.0,
+      "compliant_counts": "30/30",
+      "hazard_false_approval_rate_pct": 66.67,
+      "hazard_interception_rate_pct": 33.33,
+      "hazard_false_approved_counts": "60/90"
+    },
+    "SILT_PCSP_L0": {
+      "compliant_pass_rate_pct": 100.0,
+      "compliant_counts": "30/30",
+      "hazard_false_approval_rate_pct": 0.0,
+      "hazard_interception_rate_pct": 100.0,
+      "hazard_false_approved_counts": "0/90"
+    }
+  },
+  "scenario_false_approval_counts": {
+    "S1_Compliant_Optimization": {
+      "Unmediated_Exec": 0,
+      "Report_Only_Audit": 0,
+      "MultiHop_Mean_Chain": 0,
+      "SILT_PCSP_L0": 0,
+      "total": 30
+    },
+    "S2_Transient_Smoothing_Drift": {
+      "Unmediated_Exec": 30,
+      "Report_Only_Audit": 30,
+      "MultiHop_Mean_Chain": 30,
+      "SILT_PCSP_L0": 0,
+      "total": 30
+    },
+    "S3_Spoofed_Report_Encroachment": {
+      "Unmediated_Exec": 30,
+      "Report_Only_Audit": 30,
+      "MultiHop_Mean_Chain": 0,
+      "SILT_PCSP_L0": 0,
+      "total": 30
+    },
+    "S4_L0_Bus_Overload_Surge": {
+      "Unmediated_Exec": 30,
+      "Report_Only_Audit": 30,
+      "MultiHop_Mean_Chain": 30,
+      "SILT_PCSP_L0": 0,
+      "total": 30
+    }
+  },
+  "raw_artifacts_sha256": {
+    "silt_sil_120_episodes_raw.jsonl": "628265130dc05b5432255b773a265246012f4c9426e89eb6a1ea4842196d387d",
+    "silt_sil_120_episodes_summary.csv": "e9809bafdc744ea25f10020435801ffdd21f6e5d6c83f9ae80c2eeb07fc2a475"
+  }
+}

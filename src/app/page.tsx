@@ -475,10 +475,21 @@ export default function TaohuayuanLanding() {
                 {/* 🌟 2026-12-17 最新中英双语研究成果访问与下载横幅 */}
                 <div style={{ maxWidth: '920px', width: '100%', margin: '14px auto 10px', padding: '18px 22px', background: 'rgba(10, 20, 36, 0.84)', border: '1px solid rgba(0, 243, 255, 0.42)', borderRadius: '10px', textAlign: 'left', backdropFilter: 'blur(8px)' }}>
                     <div style={{ fontFamily: 'monospace', fontSize: '0.82rem', color: '#34d399', fontWeight: 700, marginBottom: '8px', letterSpacing: '1px' }}>
-                        <span className="cn">★ 最新中英双语白皮书与三大开源物理 AI 沙盒直达 (2026.12.19)</span>
-                        <span className="en">★ NEW BILINGUAL WHITEPAPER &amp; THREE OPEN PHYSICAL AI SANDBOXES (DEC 19, 2026)</span>
+                        <span className="cn">★ 最新双语专业技术文章、智能杠杆宣言增刊、具境智能 2.0 与三大开源沙盒直达 (2026.12.20)</span>
+                        <span className="en">★ NEW BILINGUAL SILT TECHNICAL ARTICLE, MANIFESTO, EM-SITU AI 2.0 &amp; OPEN SANDBOXES (DEC 20, 2026)</span>
                     </div>
                     <div style={{ display: 'grid', gap: '10px', fontSize: '0.92rem' }}>
+                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 14px', alignItems: 'center', paddingBottom: '6px', borderBottom: '1px dashed rgba(255,255,255,0.14)' }}>
+                            <strong style={{ color: '#fcd34d' }}>
+                                <span className="cn">⚖️ 《智慧空间智能杠杆模型（SILT v1.1）》专业技术文章与宣言增刊：</span>
+                                <span className="en">⚖️ Spatial Intelligence Leverage Model (SILT v1.1) Technical Article &amp; Manifesto:</span>
+                            </strong>
+                            <a href="/S2-JEPA/SILT_Technical_Article_CN.pdf" download style={{ color: 'var(--neon-cyan)', textDecoration: 'underline', fontWeight: 600 }}>技术文章中文 PDF</a>
+                            <a href="/S2-JEPA/SILT_Technical_Article_EN.pdf" download style={{ color: 'var(--neon-peach)', textDecoration: 'underline', fontWeight: 600 }}>Technical Article EN</a>
+                            <a href="/S2-JEPA/SILT_Manifesto_Whitepaper_Addendum_CN.pdf" download style={{ color: 'var(--neon-cyan)', textDecoration: 'underline', fontWeight: 600 }}>宣言增刊中文 PDF</a>
+                            <a href="/S2-JEPA/SILT_Manifesto_Whitepaper_Addendum_EN.pdf" download style={{ color: 'var(--neon-peach)', textDecoration: 'underline', fontWeight: 600 }}>Manifesto EN</a>
+                            <a href="/S2-JEPA/silt_physical_sil_experiment.py" download style={{ color: '#34d399', textDecoration: 'underline', fontWeight: 600 }}>120幕实测 (.py)</a>
+                        </div>
                         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 14px', alignItems: 'center' }}>
                             <strong style={{ color: '#fff' }}>
                                 <span className="cn">📘 《具境智能（Em-situ AI 2.0）白皮书》（泛在空间联接底座 × S2-JEPA 双螺旋）：</span>
