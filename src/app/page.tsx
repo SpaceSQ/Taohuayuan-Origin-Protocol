@@ -475,10 +475,21 @@ export default function TaohuayuanLanding() {
                 {/* 🌟 2026-12-17 最新中英双语研究成果访问与下载横幅 */}
                 <div style={{ maxWidth: '920px', width: '100%', margin: '14px auto 10px', padding: '18px 22px', background: 'rgba(10, 20, 36, 0.84)', border: '1px solid rgba(0, 243, 255, 0.42)', borderRadius: '10px', textAlign: 'left', backdropFilter: 'blur(8px)' }}>
                     <div style={{ fontFamily: 'monospace', fontSize: '0.82rem', color: '#34d399', fontWeight: 700, marginBottom: '8px', letterSpacing: '1px' }}>
-                        <span className="cn">★ 最新双语专业技术文章、智能杠杆宣言增刊、具境智能 2.0 与三大开源沙盒直达 (2026.12.20)</span>
-                        <span className="en">★ NEW BILINGUAL SILT TECHNICAL ARTICLE, MANIFESTO, EM-SITU AI 2.0 &amp; OPEN SANDBOXES (DEC 20, 2026)</span>
+                        <span className="cn">★ 最新《SILT v2.0 物理 AI 行星安全路由器白皮书》、全球前沿大模型倡议书 (RFC) 与双语成果直达 (2026.12.22)</span>
+                        <span className="en">★ NEW SILT v2.0 PLANETARY SAFETY ROUTER WHITEPAPER, GLOBAL FRONTIER LABS RFC &amp; SDK LIVE (DEC 22, 2026)</span>
                     </div>
                     <div style={{ display: 'grid', gap: '10px', fontSize: '0.92rem' }}>
+                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 14px', alignItems: 'center', paddingBottom: '6px', borderBottom: '1px dashed rgba(255,255,255,0.14)' }}>
+                            <strong style={{ color: '#38bdf8' }}>
+                                <span className="cn">🛡️ 《SILT v2.0 物理 AI 行星安全路由器白皮书》暨全球公开倡议书 (RFC)：</span>
+                                <span className="en">🛡️ SILT v2.0 Physical AI Planetary Safety Router Whitepaper &amp; Global RFC:</span>
+                            </strong>
+                            <a href="/S2-JEPA/SILT_v2_Physical_AI_Safety_Router_Whitepaper_CN.pdf" download style={{ color: 'var(--neon-cyan)', textDecoration: 'underline', fontWeight: 600 }}>中文白皮书 PDF</a>
+                            <a href="/S2-JEPA/SILT_v2_Physical_AI_Safety_Router_Whitepaper_EN.pdf" download style={{ color: 'var(--neon-peach)', textDecoration: 'underline', fontWeight: 600 }}>Whitepaper EN PDF</a>
+                            <a href="/S2-JEPA/RFC-S2-PSR-2026_Earth_Physical_Safety_Routing_CN_EN.md" download style={{ color: '#fcd34d', textDecoration: 'underline', fontWeight: 600 }}>全球倡议书 RFC</a>
+                            <a href="/S2-JEPA/s2_frontier_physical_router_sdk.py" download style={{ color: '#34d399', textDecoration: 'underline', fontWeight: 600 }}>前沿模型合规 SDK (.py)</a>
+                            <a href="/S2-JEPA/router_experiment_logs/s2_psr_planetary_81cells_steps.csv" download style={{ color: '#c084fc', textDecoration: 'underline', fontWeight: 600 }}>22,680步日志 (.csv)</a>
+                        </div>
                         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 14px', alignItems: 'center', paddingBottom: '6px', borderBottom: '1px dashed rgba(255,255,255,0.14)' }}>
                             <strong style={{ color: '#fcd34d' }}>
                                 <span className="cn">⚖️ 《智慧空间智能杠杆模型（SILT v1.1）》专业技术文章与宣言增刊：</span>
