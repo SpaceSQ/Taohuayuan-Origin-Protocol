@@ -46,3 +46,4 @@ __pycache__/
 
 # 忽略 SQLite 数据库（确保数据主权留在本地）
 scripts/taohuayuan_news.db
+.env.s2_arena_keys

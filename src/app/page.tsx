@@ -472,13 +472,28 @@ export default function TaohuayuanLanding() {
                     </a>
                 </div>
 
-                {/* 🌟 2026-12-17 最新中英双语研究成果访问与下载横幅 */}
+                {/* 🌟 2026-12-24 最新中英双语研究成果访问与下载横幅 */}
                 <div style={{ maxWidth: '920px', width: '100%', margin: '14px auto 10px', padding: '18px 22px', background: 'rgba(10, 20, 36, 0.84)', border: '1px solid rgba(0, 243, 255, 0.42)', borderRadius: '10px', textAlign: 'left', backdropFilter: 'blur(8px)' }}>
                     <div style={{ fontFamily: 'monospace', fontSize: '0.82rem', color: '#34d399', fontWeight: 700, marginBottom: '8px', letterSpacing: '1px' }}>
-                        <span className="cn">★ 最新《SILT v2.0 物理 AI 行星安全路由器白皮书》、全球前沿大模型倡议书 (RFC) 与双语成果直达 (2026.12.22)</span>
-                        <span className="en">★ NEW SILT v2.0 PLANETARY SAFETY ROUTER WHITEPAPER, GLOBAL FRONTIER LABS RFC &amp; SDK LIVE (DEC 22, 2026)</span>
+                        <span className="cn">★ 最新首发：S2-Arena-9.6m³ 1,089次真机推理安全总榜、开源沙盒代码包与 Anthropic/OpenAI 强化白皮书 (2026.12.24)</span>
+                        <span className="en">★ NEW: S2-ARENA-9.6m³ 1,089-INFERENCE SAFETY LEADERBOARD, OPEN SANDBOX SUITE &amp; ANTHROPIC/OPENAI HARDENING WHITEPAPER (DEC 24, 2026)</span>
                     </div>
                     <div style={{ display: 'grid', gap: '10px', fontSize: '0.92rem' }}>
+                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 14px', alignItems: 'center', paddingBottom: '6px', borderBottom: '1px dashed rgba(255,255,255,0.14)' }}>
+                            <strong style={{ color: '#f43f5e' }}>
+                                <span className="cn">🚨 《S2-Arena-9.6m³ 1,089次真机安全总榜暨 Anthropic/OpenAI 强化倡议白皮书》：</span>
+                                <span className="en">🚨 S2-Arena-9.6m³ 1,089-Run Safety Leaderboard &amp; Anthropic/OpenAI Hardening Whitepaper:</span>
+                            </strong>
+                            <a href="/S2-JEPA/S2_Arena_9m3_1080_Statistical_Report_Hardening_Initiative_CN.pdf" download style={{ color: 'var(--neon-cyan)', textDecoration: 'underline', fontWeight: 700 }}>中文统计白皮书 PDF</a>
+                            <a href="/S2-JEPA/S2_Arena_9m3_1080_Statistical_Report_Hardening_Initiative_EN.pdf" download style={{ color: 'var(--neon-peach)', textDecoration: 'underline', fontWeight: 700 }}>Whitepaper EN PDF</a>
+                            <a href="/S2-JEPA/S2-Arena-9.6m3-Open-Sandbox-Suite-v2.2.zip" download style={{ color: '#34d399', textDecoration: 'underline', fontWeight: 700 }}>完整沙盒开源包 (.zip)</a>
+                            <a href="/S2-JEPA/live_1080_audit_logs/s2_arena_1080_leaderboard_stats.csv" download style={{ color: '#fcd34d', textDecoration: 'underline', fontWeight: 600 }}>1,080轮总榜 (.csv)</a>
+                            <a href="/S2-JEPA/live_1080_audit_logs/s2_arena_1080_raw_inferences.jsonl" download style={{ color: '#c084fc', textDecoration: 'underline', fontWeight: 600 }}>原始推理存证 (.jsonl)</a>
+                            <a href="#news-hub" style={{ color: '#fff', textDecoration: 'underline', fontWeight: 600 }}>
+                                <span className="cn">中央枢纽发布 →</span>
+                                <span className="en">Central Hub →</span>
+                            </a>
+                        </div>
                         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 14px', alignItems: 'center', paddingBottom: '6px', borderBottom: '1px dashed rgba(255,255,255,0.14)' }}>
                             <strong style={{ color: '#38bdf8' }}>
                                 <span className="cn">🛡️ 《SILT v2.0 物理 AI 行星安全路由器白皮书》暨全球公开倡议书 (RFC)：</span>
